@@ -1171,20 +1171,20 @@
         }
       },
       "estado": {
-        "valor": "operativo",
-        "texto": "Abierto de 09:00–19:00 (hora de Argentina), según Gendarmería (parte del 27/11, 08:49).",
+        "valor": "cerrado",
+        "texto": "Cerrado por Gendarmería (parte del 28/11, 18:08, hora de Argentina): la web oficial lo marca cerrado dentro de su horario (09:00–19:00), sin motivo publicado.",
         "fuente": "ar-seguridad-paso-sico",
-        "publicado": "2026-11-27",
-        "actualizado": "2026-11-27",
+        "publicado": "2026-11-28",
+        "actualizado": "2026-11-28",
         "evidencia": "oficial",
         "validacion": "verificado",
         "verificacion": {
           "verificadoPor": "vigilante",
           "rol": "vigilante",
-          "fecha": "2026-11-27",
-          "alcance": "Leído automáticamente de la web oficial el 27/11 a las 10:00 (hora de Argentina): estado de Gendarmería «ABIERTO», Vialidad «HABILITADA»."
+          "fecha": "2026-11-28",
+          "alcance": "Leído automáticamente de la web oficial el 28/11 a las 19:00 (hora de Argentina): estado de Gendarmería «CERRADO», Vialidad «HABILITADA»."
         },
-        "consultado": "2026-11-27T13:00:26.673Z"
+        "consultado": "2026-11-28T22:00:23.479Z"
       },
       "horarios": [
         {
@@ -1570,6 +1570,22 @@
             "fecha": "2026-11-26",
             "alcance": "Leído automáticamente de la web oficial el 26/11 a las 19:00 (hora de Argentina): estado de Gendarmería «CERRADO», Vialidad «HABILITADA»."
           }
+        },
+        {
+          "fecha": "2026-11-27",
+          "valor": "operativo",
+          "texto": "Abierto de 09:00–19:00 (hora de Argentina), según Gendarmería (parte del 27/11, 08:49).",
+          "fuente": "ar-seguridad-paso-sico",
+          "publicado": "2026-11-27",
+          "actualizado": "2026-11-27",
+          "evidencia": "oficial",
+          "validacion": "verificado",
+          "verificacion": {
+            "verificadoPor": "vigilante",
+            "rol": "vigilante",
+            "fecha": "2026-11-27",
+            "alcance": "Leído automáticamente de la web oficial el 27/11 a las 10:00 (hora de Argentina): estado de Gendarmería «ABIERTO», Vialidad «HABILITADA»."
+          }
         }
       ],
       "controles": [
@@ -1700,25 +1716,6 @@
           }
         },
         {
-          "lado": "AR",
-          "emisor": "Gendarmería Nacional",
-          "organismo": "ar-pasos",
-          "valor": "operativo",
-          "texto": "Abierto, horario 09:00–19:00 (hora de Argentina).",
-          "hora": "08:57",
-          "fuente": "ar-seguridad-paso-sico",
-          "publicado": "2026-11-28",
-          "actualizado": "2026-11-28",
-          "evidencia": "oficial",
-          "validacion": "verificado",
-          "verificacion": {
-            "verificadoPor": "vigilante",
-            "rol": "vigilante",
-            "fecha": "2026-11-28",
-            "alcance": "Leído automáticamente de la web oficial el 28/11 a las 10:00 (hora de Argentina): estado de Gendarmería «ABIERTO», horario 09:00-19:00."
-          }
-        },
-        {
           "lado": "CL",
           "emisor": "Unidad de Pasos Fronterizos de Chile (Región de Antofagasta)",
           "fuente": "upf-chile-canal",
@@ -1734,6 +1731,25 @@
             "rol": "responsable-editorial",
             "fecha": "2026-11-28",
             "alcance": "Comprobado el 28/11/2026 con el texto del parte oficial de la Unidad de Pasos Fronterizos de Chile (Región de Antofagasta, canal de WhatsApp, parte del 28/11/2026, sin hora de publicación), enviado por el responsable editorial, que confirma que Chile y Argentina tienen la misma hora: Complejo Fronterizo Integrado Sico «HABILITADO», horario 09:00 a 18:00 (Chile y Argentina), tipo de flujo: vehículos de transporte de pasajeros, particulares y camiones sin carga; ruta CH-23 transitable."
+          }
+        },
+        {
+          "lado": "AR",
+          "emisor": "Gendarmería Nacional",
+          "organismo": "ar-pasos",
+          "valor": "cerrado",
+          "texto": "Cerrado por Gendarmería: la web oficial marca el paso cerrado dentro de su horario, sin motivo publicado.",
+          "hora": "18:08",
+          "fuente": "ar-seguridad-paso-sico",
+          "publicado": "2026-11-28",
+          "actualizado": "2026-11-28",
+          "evidencia": "oficial",
+          "validacion": "verificado",
+          "verificacion": {
+            "verificadoPor": "vigilante",
+            "rol": "vigilante",
+            "fecha": "2026-11-28",
+            "alcance": "Leído automáticamente de la web oficial el 28/11 a las 19:00 (hora de Argentina): estado de Gendarmería «CERRADO», horario 09:00-19:00."
           }
         }
       ]
