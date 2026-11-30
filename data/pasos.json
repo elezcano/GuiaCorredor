@@ -1134,19 +1134,19 @@
           "lado": "AR",
           "emisor": "Gendarmería Nacional",
           "organismo": "ar-pasos",
-          "valor": null,
-          "texto": "Cierre de la jornada (fuera del horario 09:00–19:15, hora de Argentina).",
-          "hora": "20:10",
+          "valor": "operativo",
+          "texto": "Abierto, horario 09:00–19:15 (hora de Argentina).",
+          "hora": "08:10",
           "fuente": "ar-seguridad-paso-jama",
-          "publicado": "2026-11-29",
-          "actualizado": "2026-11-29",
+          "publicado": "2026-11-30",
+          "actualizado": "2026-11-30",
           "evidencia": "oficial",
           "validacion": "verificado",
           "verificacion": {
             "verificadoPor": "vigilante",
             "rol": "vigilante",
-            "fecha": "2026-11-29",
-            "alcance": "Leído automáticamente de la web oficial el 29/11 a las 21:00 (hora de Argentina): estado de Gendarmería «CERRADO», horario 09:00-19:15."
+            "fecha": "2026-11-30",
+            "alcance": "Leído automáticamente de la web oficial el 30/11 a las 10:00 (hora de Argentina): estado de Gendarmería «ABIERTO», horario 09:00-19:15."
           }
         }
       ]
@@ -1171,20 +1171,20 @@
         }
       },
       "estado": {
-        "valor": "operativo",
-        "texto": "Abierto de 09:00–19:00 (hora de Argentina), según Gendarmería (parte del 29/11, 08:06).",
+        "valor": "pendiente",
+        "texto": "Sin confirmar: a las 10:00 (hora de Argentina) Gendarmería sigue marcando el cierre de la noche (parte del 29/11, 20:06) y no ha publicado la apertura desde entonces.",
         "fuente": "ar-seguridad-paso-sico",
         "publicado": "2026-11-29",
-        "actualizado": "2026-11-29",
+        "actualizado": "2026-11-30",
         "evidencia": "oficial",
         "validacion": "verificado",
         "verificacion": {
           "verificadoPor": "vigilante",
           "rol": "vigilante",
-          "fecha": "2026-11-29",
-          "alcance": "Leído automáticamente de la web oficial el 29/11 a las 09:00 (hora de Argentina): estado de Gendarmería «ABIERTO», Vialidad «HABILITADA»."
+          "fecha": "2026-11-30",
+          "alcance": "Leído automáticamente de la web oficial el 30/11 a las 10:00 (hora de Argentina): estado de Gendarmería «CERRADO», Vialidad «HABILITADA»."
         },
-        "consultado": "2026-11-29T12:00:44.383Z"
+        "consultado": "2026-11-30T13:00:28.720Z"
       },
       "horarios": [
         {
@@ -1602,6 +1602,22 @@
             "fecha": "2026-11-28",
             "alcance": "Leído automáticamente de la web oficial el 28/11 a las 19:00 (hora de Argentina): estado de Gendarmería «CERRADO», Vialidad «HABILITADA»."
           }
+        },
+        {
+          "fecha": "2026-11-29",
+          "valor": "operativo",
+          "texto": "Abierto de 09:00–19:00 (hora de Argentina), según Gendarmería (parte del 29/11, 08:06).",
+          "fuente": "ar-seguridad-paso-sico",
+          "publicado": "2026-11-29",
+          "actualizado": "2026-11-29",
+          "evidencia": "oficial",
+          "validacion": "verificado",
+          "verificacion": {
+            "verificadoPor": "vigilante",
+            "rol": "vigilante",
+            "fecha": "2026-11-29",
+            "alcance": "Leído automáticamente de la web oficial el 29/11 a las 09:00 (hora de Argentina): estado de Gendarmería «ABIERTO», Vialidad «HABILITADA»."
+          }
         }
       ],
       "controles": [
@@ -1657,24 +1673,6 @@
         }
       ],
       "partes": [
-        {
-          "lado": "AR",
-          "emisor": "Vialidad Nacional",
-          "valor": null,
-          "texto": "RN 51 tramo San Antonio De Los Cobres - Paso De Sico. Transitar con precaución maquinas trabjando en badenes con material.",
-          "hora": "08:30",
-          "fuente": "ar-seguridad-paso-sico",
-          "publicado": "2026-11-25",
-          "actualizado": "2026-11-25",
-          "evidencia": "oficial",
-          "validacion": "verificado",
-          "verificacion": {
-            "verificadoPor": "vigilante",
-            "rol": "vigilante",
-            "fecha": "2026-11-25",
-            "alcance": "Leído automáticamente de la web oficial el 25/11 a las 09:00 (hora de Argentina): aviso de Vialidad «HABILITADA»: RN 51 tramo San Antonio De Los Cobres - Paso De Sico. Transitar con precaución maquinas trabjando en badenes con material."
-          }
-        },
         {
           "lado": "CL",
           "emisor": "Unidad de Pasos Fronterizos de Chile (Región de Antofagasta)",
@@ -1766,6 +1764,24 @@
             "rol": "vigilante",
             "fecha": "2026-11-29",
             "alcance": "Leído automáticamente de la web oficial el 29/11 a las 21:00 (hora de Argentina): estado de Gendarmería «CERRADO», horario 09:00-19:00."
+          }
+        },
+        {
+          "lado": "AR",
+          "emisor": "Vialidad Nacional",
+          "valor": null,
+          "texto": "RN 51 tramo San Antonio De Los Cobres - Paso De Sico. Transitar con precaución maquinas trabjando en badenes con material.",
+          "hora": "08:30",
+          "fuente": "ar-seguridad-paso-sico",
+          "publicado": "2026-11-30",
+          "actualizado": "2026-11-30",
+          "evidencia": "oficial",
+          "validacion": "verificado",
+          "verificacion": {
+            "verificadoPor": "vigilante",
+            "rol": "vigilante",
+            "fecha": "2026-11-30",
+            "alcance": "Leído automáticamente de la web oficial el 30/11 a las 10:00 (hora de Argentina): aviso de Vialidad «HABILITADA»: RN 51 tramo San Antonio De Los Cobres - Paso De Sico. Transitar con precaución maquinas trabjando en badenes con material."
           }
         }
       ]
