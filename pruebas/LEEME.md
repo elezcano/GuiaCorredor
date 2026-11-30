@@ -13,6 +13,7 @@ Abren la web en Chromium, como lo haría un usuario, y comprueban que lo que ya 
 | `servicio.cjs` | Cómo de fiables somos (decisión 39): cobertura, retraso, registro, bitácora y la página `/fiabilidad/` |
 | `sentido.cjs` | Sentido del cruce (HU-105): botón «⇄», orden de controles y partes, sentido en la URL y enlaces del planificador |
 | `fichas-paso.cjs` | Fichas de paso (HU-65 a HU-68): hora local, «abierto ahora», controles, botón Llamar y novedades |
+| `parte-chile.cjs` | Parte de Chile (decisión 47): el lector saca Jama y Sico del mensaje real del 28/11, no mezcla otros complejos, no duplica, no inventa y no carga partes de más de 7 días |
 | `partes.cjs` | Partes por organismo (HU-73): fecha, hora, antigüedad, «sin parte cargado» y aviso a partir de 48 h |
 
 ## Por qué no fallan solas con el paso del tiempo
