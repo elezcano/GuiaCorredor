@@ -485,7 +485,8 @@
         "rol": "vigilante",
         "fecha": "2026-11-27",
         "alcance": "Leído automáticamente de la web oficial el 27/11 a las 15:00 (hora de Argentina): BOQUERON – Ramales: BOQUERON – Ramales: Clausurada (P/T/T/V). Informe del MOPC del 27/11/2026, 13:00 (hora de Paraguay).."
-      }
+      },
+      "ausencias": 1
     },
     {
       "id": "mopc-ruta-boqueron-ramales-no-pavimentados-me-ph",
@@ -513,7 +514,8 @@
         "rol": "vigilante",
         "fecha": "2026-11-27",
         "alcance": "Leído automáticamente de la web oficial el 27/11 a las 15:00 (hora de Argentina): Tramo: BOQUERON · RAMALES NO PAVIMENTADOS: BOQUERON · RAMALES NO PAVIMENTADOS: Clausurado para todo tipo de vehiculos por lluvia. Informe del MOPC del 27/11/2026, 13:00 (hora de Paraguay).."
-      }
+      },
+      "ausencias": 1
     },
     {
       "id": "vn-jujuy-rn9-s-s-de-jujuy-yala",
