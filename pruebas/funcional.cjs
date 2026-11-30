@@ -101,6 +101,13 @@ const fallos = []; const ok = (c, m) => { if (!c) fallos.push(m); };
   ok((await p.getAttribute('meta[name="robots"]', 'content')) === 'noindex, nofollow', 'operación: debe ser noindex');
   ok((await p.$$('main table')).length >= 4 && /Pendiente de verificar/.test(await p.textContent('main')), 'operación: faltan tablas o pendientes');
   ok(!(await p.$('footer a[href*="operacion"], nav a[href*="operacion"]')), 'operación: no debe salir en el menú ni en el pie');
+  // Decisión 47: pegar el parte de Chile enseña lo que se cargará y prepara el aviso de GitHub.
+  ok((await p.getAttribute('[data-parte-enviar]', 'aria-disabled')) === 'true', 'parte: sin texto, el botón no se puede usar');
+  await p.fill('[data-parte-texto]', require('fs').readFileSync(require('path').join(__dirname, 'datos/partes/chile-2026-11-28.txt'), 'utf8'));
+  const vistaParte = await p.textContent('[data-parte-vista]');
+  ok(/28\/11\/2026/.test(vistaParte) && /Jama\s*Habilitado/.test(vistaParte) && /Sico\s*Sin paso para carga/.test(vistaParte), 'parte: la vista previa debe decir Jama habilitado y Sico sin paso para carga: ' + vistaParte);
+  ok((await p.getAttribute('[data-parte-enviar]', 'aria-disabled')) === 'false' && /issues\/new\?title=Parte%20de%20Chile%2028%2F11%2F2026/.test(await p.getAttribute('[data-parte-enviar]', 'href')), 'parte: el botón debe abrir el aviso de GitHub con el título del parte');
+  ok((await p.$$('.op-kpi')).length === 6, 'operación: seis cifras arriba');
   // Buscar, directorio, guía, novedades
   await p.goto(B + '/buscar/?q=jama'); await p.waitForSelector('#resultados li');
   ok((await p.$$('#resultados li')).length > 0, 'buscador sin resultados');

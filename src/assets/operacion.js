@@ -20,6 +20,13 @@
   const json = (url) => fetch(url, { cache: 'no-store' }).then((r) => (r.ok ? r.json() : Promise.reject(new Error(`HTTP ${r.status}`))));
   const texto = (url) => fetch(url, { cache: 'no-store' }).then((r) => (r.ok ? r.text() : ''));
   const acciones = [];
+  const kpi = (id, valor, tono, pie = '') => {
+    const k = raiz.querySelector(`[data-op-k="${id}"]`);
+    if (!k) return;
+    k.dataset.tono = tono;
+    k.querySelector('.op-kpi-valor').textContent = valor;
+    k.querySelector('.op-kpi-pie').textContent = pie;
+  };
   const accion = () => {
     const p = $('[data-op-accion]');
     p.hidden = !acciones.length;
@@ -29,22 +36,28 @@
   json(raw('vigilancia.json'))
     .then((v) => {
       const viejo = (Date.now() - Date.parse(v.ultimaPasada)) / 36e5 > 2;
-      $('[data-op-vigilante]').innerHTML = `<span class="${viejo ? 'op-cerrado' : 'op-abierto'}">${viejo ? '✗' : '✓'} última pasada ${esc(horaAR(v.ultimaPasada))} (${esc(hace(v.ultimaPasada))})</span>`;
+      kpi('vigilante', hace(v.ultimaPasada), viejo ? 'rojo' : 'verde', `última pasada ${horaAR(v.ultimaPasada)}`);
       if (viejo) acciones.push('El vigilante no pasa desde hace más de 2 h: mira Actions.');
-      const filas = Object.entries(v.fuentes || {})
+      const lista = Object.entries(v.fuentes || {});
+      const malas = lista.filter(([, f]) => f.fallosSeguidos).length;
+      const atrasadas = lista.filter(([, f]) => !f.fallosSeguidos && f.atrasada).length;
+      kpi('fuentes', `${lista.length - malas - atrasadas}/${lista.length}`, malas ? 'rojo' : atrasadas ? 'ambar' : 'verde', [malas && `${malas} fallan`, atrasadas && `${atrasadas} atrasadas`].filter(Boolean).join(' · ') || 'todas bien');
+      $('[data-op-fuentes-resumen]').textContent = `${lista.length} · primero las que fallan`;
+      const filas = lista
         .sort(([, a], [, b]) => (b.fallosSeguidos || 0) - (a.fallosSeguidos || 0) || Number(!!b.atrasada) - Number(!!a.atrasada))
         .map(([id, f]) => {
-          const estado = f.fallosSeguidos ? ['op-cerrado', 'falla'] : f.atrasada ? ['op-sin-confirmar', 'atrasada'] : ['op-abierto', 'ok'];
-          if (f.fallosSeguidos >= 3) acciones.push(`${f.nombre}: ${f.fallosSeguidos} fallos seguidos.`);
-          return `<tr class="${f.fallosSeguidos ? 'op-mal' : ''}"><td>${f.url ? `<a href="${esc(f.url)}" rel="noopener">${esc(f.nombre || id)}</a>` : esc(f.nombre || id)}<small> ${esc(id)}</small></td><td data-c="Última buena" class="num">${esc(horaAR(f.ultimaLecturaBuena))}</td><td data-c="Publicó" class="num">${esc(horaAR(f.ultimaPublicacion))}</td><td data-c="Estado" class="${estado[0]}">${estado[1]}</td><td data-c="Fallos" class="num">${f.fallosSeguidos || 0}</td><td data-c="Error">${esc(f.ultimoError || '—')}</td><td data-c=""><a href="https://github.com/${repo}/blob/main/data/fuentes-vigilancia.csv">csv ↗</a></td></tr>`;
+          const estado = f.fallosSeguidos ? ['cerrado', `falla ×${f.fallosSeguidos}`] : f.atrasada ? ['restricciones', 'atrasada'] : ['abierto', 'bien'];
+          if (f.fallosSeguidos >= 3) acciones.push(`${f.nombre || id}: ${f.fallosSeguidos} fallos seguidos.`);
+          return `<tr class="${f.fallosSeguidos ? 'op-mal' : ''}"><td>${f.url ? `<a href="${esc(f.url)}" rel="noopener">${esc(f.nombre || id)}</a>` : esc(f.nombre || id)}</td><td data-c="Estado"><span class="op-chip op-${estado[0]}">${estado[1]}</span></td><td data-c="Última buena" class="num">${esc(horaAR(f.ultimaLecturaBuena))}</td><td data-c="Error"><small>${esc(f.ultimoError || '—')}</small></td></tr>`;
         });
-      $('[data-op-fuentes] tbody').innerHTML = filas.join('') || '<tr><td colspan="7">Sin fuentes.</td></tr>';
-      $('[data-op-leido]').textContent = `Datos en vivo leídos a las ${horaAR(new Date().toISOString())}.`;
+      $('[data-op-fuentes] tbody').innerHTML = filas.join('') || '<tr><td colspan="4">Sin fuentes.</td></tr>';
+      $('[data-op-leido]').textContent = `leído de GitHub a las ${horaAR(new Date().toISOString())}`;
       accion();
     })
     .catch((e) => {
-      $('[data-op-vigilante]').textContent = `no se pudo leer (${e.message})`;
-      $('[data-op-fuentes] tbody').innerHTML = `<tr><td colspan="7">No se pudo leer vigilancia.json (${esc(e.message)}).</td></tr>`;
+      kpi('vigilante', 'sin dato', 'gris', `no se pudo leer (${e.message})`);
+      kpi('fuentes', 'sin dato', 'gris');
+      $('[data-op-fuentes] tbody').innerHTML = `<tr><td colspan="4">No se pudo leer vigilancia.json (${esc(e.message)}).</td></tr>`;
     });
 
   json(api('actions/workflows/vigia.yml/runs?per_page=1'))
@@ -52,17 +65,17 @@
       const c = r.workflow_runs?.[0];
       if (!c) throw new Error('sin ejecuciones');
       const ok = c.conclusion === 'success';
-      $('[data-op-vigia]').innerHTML = `<a class="${ok ? 'op-abierto' : c.conclusion ? 'op-cerrado' : 'op-sin-confirmar'}" href="${esc(c.html_url)}">${ok ? '✓ verde' : esc(c.conclusion || c.status)} · ${esc(horaAR(c.created_at))}</a>`;
+      kpi('vigia', ok ? 'en verde' : c.conclusion ? 'en rojo' : 'en marcha', ok ? 'verde' : c.conclusion ? 'rojo' : 'gris', horaAR(c.created_at));
       if (c.conclusion && !ok) { acciones.push('El Vigía está en rojo: es un fallo nuestro.'); accion(); }
     })
-    .catch((e) => ($('[data-op-vigia]').textContent = `no se pudo leer (${e.message})`));
+    .catch((e) => kpi('vigia', 'sin dato', 'gris', `no se pudo leer (${e.message})`));
 
   json(api('issues?state=open&per_page=30'))
     .then((l) => {
       const solo = l.filter((i) => !i.pull_request);
-      $('[data-op-issues]').innerHTML = solo.length ? solo.map((i) => `<a href="${esc(i.html_url)}">#${i.number} ${esc(i.title)}</a>`).join('<br>') : 'ninguno';
+      kpi('issues', String(solo.length), solo.length ? 'ambar' : 'verde', solo[0] ? `#${solo[0].number} ${solo[0].title}`.slice(0, 60) : 'ninguno abierto');
     })
-    .catch((e) => ($('[data-op-issues]').textContent = `no se pudo leer (${e.message})`));
+    .catch((e) => kpi('issues', 'sin dato', 'gris', `no se pudo leer (${e.message})`));
 
   // Registro: hoy y ayer (UTC, como los nombra el vigilante).
   const dia = (n) => new Date(Date.now() - n * 864e5).toISOString().slice(0, 10);
@@ -88,4 +101,31 @@
     raiz.querySelectorAll('[data-op-paso], [data-op-errores], [data-op-cambios]').forEach((x) => x.addEventListener('change', pintar));
     pintar();
   });
+
+  // Parte de Chile (decisión 47): se lee aquí con el mismo lector que usa GitHub y se envía como aviso.
+  const caja = $('[data-parte-texto]');
+  const vista = $('[data-parte-vista]');
+  const enviar = $('[data-parte-enviar]');
+  const ESTADO = { operativo: ['abierto', 'Habilitado'], restricciones: ['restricciones', 'Sin paso para carga'], cerrado: ['cerrado', 'No habilitado'] };
+  const leer = () => {
+    const t = caja.value.trim();
+    enviar.setAttribute('aria-disabled', 'true');
+    enviar.href = '#parte-chile';
+    if (!t) { vista.innerHTML = ''; return; }
+    const r = globalThis.leerParteChile ? globalThis.leerParteChile(t) : { fecha: null, pasos: [], avisos: ['No se pudo cargar el lector.'] };
+    const dmy = r.fecha ? r.fecha.split('-').reverse().join('/') : '';
+    vista.innerHTML =
+      (r.pasos.length
+        ? `<p class="op-parte-fecha">Parte del <b>${esc(dmy || '¿?')}</b> · esto es lo que se cargará:</p><table class="op-tabla"><tbody>${r.pasos
+            .map((p) => `<tr><td><b>${esc(p.nombre)}</b></td><td><span class="op-chip op-${ESTADO[p.valor][0]}">${ESTADO[p.valor][1]}</span></td><td class="num">${esc(p.horario || '—')}</td><td><small>${esc(p.ruta || '')}</small></td></tr>`)
+            .join('')}</tbody></table>`
+        : '') + (r.avisos.length ? `<ul class="op-parte-avisos">${r.avisos.map((a) => `<li>${esc(a)}</li>`).join('')}</ul>` : '');
+    if (!r.fecha || !r.pasos.length) return;
+    const cuerpo = `Texto del parte, tal cual (no lo edites):\n\n\`\`\`\n${t}\n\`\`\`\n`;
+    enviar.href = `https://github.com/${repo}/issues/new?title=${encodeURIComponent(`Parte de Chile ${dmy}`)}&body=${encodeURIComponent(cuerpo)}`;
+    enviar.setAttribute('aria-disabled', 'false');
+  };
+  caja.addEventListener('input', leer);
+  enviar.addEventListener('click', (e) => { if (enviar.getAttribute('aria-disabled') === 'true') e.preventDefault(); else enviar.target = '_blank'; });
+  leer();
 })();

@@ -111,6 +111,13 @@ El vigilante lee cada hora, de 06 a 21 h de Argentina, las filas `activa` de [`f
 
 «Fuentes que vigilamos» (`/fuentes/`) muestra una fila por país con cuántas fuentes hay, cuántas se leen cada hora, cuántas a mano y cuántas faltan; dentro, solo el nombre y el enlace oficial. Cómo se lee cada una, su regla, cada cuánto publica el organismo y su último error están en `/operacion/` (decisión 45).
 
+## Cargar el parte de Chile
+
+El parte de la Unidad de Pasos Fronterizos solo sale por WhatsApp y X. Dos maneras de cargarlo, con el mismo resultado (un parte del lado chileno en `pasos.json`, sin tocar horarios ni estado):
+
+1. **Desde `/operacion/`** (decisión 47): pegar el texto del mensaje en «Parte de Chile», revisar lo que se va a cargar y pulsar «Enviar y publicar». GitHub abre el aviso; al crearlo, `parte-chile.yml` lo carga, publica y contesta en el aviso.
+2. **Por el chat con Claude** (decisión 46): pasarle la captura o el texto.
+
 ## Cambiar o añadir una fuente
 
 | Quiero… | En `fuentes-vigilancia.csv` |

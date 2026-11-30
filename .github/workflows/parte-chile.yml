@@ -1,0 +1,86 @@
+# Parte de Chile desde /operacion/ (decisión 47). Ernesto pega el texto del parte de la Unidad de Pasos
+# Fronterizos en /operacion/ y lo envía como aviso de GitHub («Parte de Chile dd/mm/aaaa»). Este flujo lo
+# lee con el mismo lector que la página, lo carga en data/pasos.json, comprueba los datos, sube a main,
+# publica la web y contesta en el aviso. Solo atiende avisos del dueño del repositorio: los de cualquier
+# otra persona se ignoran. El texto del aviso va por variable de entorno, nunca dentro del script.
+name: Parte de Chile
+
+on:
+  issues:
+    types: [opened, edited]
+
+permissions:
+  contents: write
+  issues: write
+  actions: write # un push con GITHUB_TOKEN no lanza «Publicar web» por sí solo
+
+concurrency:
+  group: parte-chile
+  cancel-in-progress: false
+
+jobs:
+  cargar:
+    if: github.event.issue.user.login == github.repository_owner && startsWith(github.event.issue.title, 'Parte de Chile') && github.event.issue.state == 'open'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-audit --no-fund
+      - name: Leer y cargar el parte
+        id: cargar
+        env:
+          PARTE_TEXTO: ${{ github.event.issue.body }}
+          AVISO: ${{ github.event.issue.number }}
+          PARTE_RESUMEN: ${{ runner.temp }}/resumen.md
+        run: |
+          if node scripts/cargar-parte.mjs; then echo "ok=1" >> "$GITHUB_OUTPUT"; else echo "ok=0" >> "$GITHUB_OUTPUT"; fi
+      - name: Comprobar, subir y publicar
+        id: publicar
+        if: steps.cargar.outputs.ok == '1'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          AVISO: ${{ github.event.issue.number }}
+        run: |
+          if git diff --quiet -- data/pasos.json data/site.json; then echo "cambios=0" >> "$GITHUB_OUTPUT"; exit 0; fi
+          if ! npm run check || ! npm run build; then
+            echo "ok=0" >> "$GITHUB_OUTPUT"
+            git checkout -- data/pasos.json data/site.json
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/pasos.json data/site.json
+          git commit -q -m "Parte de Chile (aviso #${AVISO})"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
+          gh workflow run publicar.yml --ref main
+          echo "ok=1" >> "$GITHUB_OUTPUT"
+          echo "cambios=1" >> "$GITHUB_OUTPUT"
+      - name: Contestar en el aviso
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          AVISO: ${{ github.event.issue.number }}
+          CARGADO: ${{ steps.cargar.outputs.ok }}
+          PUBLICADO: ${{ steps.publicar.outputs.ok }}
+          CAMBIOS: ${{ steps.publicar.outputs.cambios }}
+          RESUMEN: ${{ runner.temp }}/resumen.md
+          EJECUCION: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          touch "$RESUMEN"
+          if [ "$CARGADO" = "1" ] && [ "$CAMBIOS" = "0" ]; then
+            printf 'Este parte ya estaba cargado igual: no cambia nada.\n' > "$RESUMEN"
+            gh issue close "$AVISO" --comment "$(cat "$RESUMEN")"
+          elif [ "$CARGADO" = "1" ] && [ "$PUBLICADO" = "1" ]; then
+            printf '\nSe publica en la web en unos minutos.\n' >> "$RESUMEN"
+            gh issue close "$AVISO" --comment "$(cat "$RESUMEN")"
+          elif [ "$CARGADO" = "1" ]; then
+            printf '**No se ha publicado:** la comprobación de datos falla con este parte. Detalle: %s\n' "$EJECUCION" > "$RESUMEN"
+            gh issue comment "$AVISO" --body-file "$RESUMEN"
+          else
+            [ -s "$RESUMEN" ] || printf '**No se ha cargado nada.** Detalle: %s\n' "$EJECUCION" > "$RESUMEN"
+            gh issue comment "$AVISO" --body-file "$RESUMEN"
+          fi

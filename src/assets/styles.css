@@ -1822,25 +1822,54 @@ textarea.cot-inp { height: 88px; padding: 12px 14px; resize: vertical; }
 .lista-fuentes li { display: flex; gap: 10px; align-items: flex-start; }
 .lista-fuentes small { display: block; color: var(--muted-foreground); }
 
-/* Decisión 45: /operacion/, página de trabajo. Tablas densas; en móvil cada fila se apila. */
-.operacion h2 { margin: 28px 0 8px; font-size: 18px; }
-.operacion h2 small { font-weight: 400; color: var(--muted-foreground); font-size: 14px; }
-.op-sistema { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 8px; }
-.op-sistema > div { border: 1px solid var(--border); border-radius: 8px; padding: 10px 12px; display: grid; gap: 4px; font-size: 14px; }
-.op-accion { background: color-mix(in srgb, var(--estado-cerrado, #b42318) 10%, transparent); border-radius: 8px; padding: 10px 12px; margin: 10px 0; }
+/* Decisiones 45 y 47: /operacion/ como panel de control. Cifras arriba, dos columnas en escritorio, tarjetas. */
+.op-dash { max-width: 1440px; margin: 0 auto; padding: 20px 16px 40px; display: grid; gap: 16px; }
+.op-cabeza { display: flex; justify-content: space-between; align-items: flex-end; gap: 12px; flex-wrap: wrap; }
+.op-cabeza h1 { margin: 0; font-size: 26px; }
+.op-cabeza p { margin: 4px 0 0; color: var(--muted-foreground); font-size: 14px; }
+.op-recargar, .op-boton { min-height: 44px; padding: 0 16px; border-radius: 8px; border: 1px solid var(--border); background: var(--card, transparent); color: inherit; font: inherit; font-weight: 600; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; text-decoration: none; }
+.op-boton { background: var(--primary); color: var(--primary-foreground, #fff); border-color: var(--primary); width: 100%; }
+.op-boton[aria-disabled="true"] { opacity: .45; cursor: not-allowed; }
+.op-kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 10px; }
+.op-kpi { --tono: var(--muted-foreground); border: 1px solid var(--border); border-left: 4px solid var(--tono); border-radius: 12px; padding: 12px 14px; display: grid; gap: 2px; background: var(--card, transparent); }
+.op-kpi[data-tono="verde"] { --tono: #12805c; } .op-kpi[data-tono="ambar"] { --tono: #b54708; } .op-kpi[data-tono="rojo"] { --tono: #b42318; }
+.op-kpi-titulo { font-size: 13px; color: var(--muted-foreground); }
+.op-kpi-valor { font-size: 24px; line-height: 1.2; font-variant-numeric: tabular-nums; }
+.op-kpi-pie { font-size: 12px; color: var(--muted-foreground); min-height: 1em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.op-accion { margin: 0; background: color-mix(in srgb, #b42318 10%, transparent); border: 1px solid color-mix(in srgb, #b42318 30%, transparent); border-radius: 12px; padding: 10px 14px; font-weight: 600; }
+.op-grid { display: grid; gap: 16px; align-items: start; }
+.op-col { display: grid; gap: 16px; min-width: 0; }
+@media (min-width: 1100px) { .op-grid { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); } }
+.op-card { border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; background: var(--card, transparent); min-width: 0; }
+.op-card h2 { margin: 0 0 10px; font-size: 17px; display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; }
+.op-card h2 small { font-weight: 400; color: var(--muted-foreground); font-size: 13px; }
+.op-plegable summary { cursor: pointer; list-style: none; } .op-plegable summary h2 { margin: 0; } .op-plegable[open] summary h2 { margin-bottom: 10px; }
+.op-plegable summary h2::after { content: '▸'; margin-left: auto; color: var(--muted-foreground); } .op-plegable[open] summary h2::after { content: '▾'; }
+.op-chip { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 12px; font-weight: 600; white-space: nowrap; background: color-mix(in srgb, var(--chip, #667085) 14%, transparent); color: var(--chip, #667085); }
+.op-chip.op-abierto { --chip: #12805c; } .op-chip.op-restricciones { --chip: #b54708; } .op-chip.op-cerrado { --chip: #b42318; } .op-chip.op-sin-confirmar { --chip: #667085; }
 .op-tabla { width: 100%; border-collapse: collapse; font-size: 14px; }
-.op-tabla th { text-align: left; font-weight: 600; border-bottom: 2px solid var(--border); padding: 6px 8px; }
-.op-tabla td { border-bottom: 1px solid var(--border); padding: 6px 8px; vertical-align: top; }
+.op-tabla th { text-align: left; font-weight: 600; font-size: 12px; color: var(--muted-foreground); border-bottom: 1px solid var(--border); padding: 6px 8px; }
+.op-tabla td { border-bottom: 1px solid var(--border); padding: 7px 8px; vertical-align: top; }
+.op-tabla tr:last-child td { border-bottom: 0; }
 .op-tabla tr.op-mal td { background: color-mix(in srgb, #f79009 8%, transparent); }
 .op-tabla small { color: var(--muted-foreground); }
 .op-tabla .num, .op-log td { font-family: 'DM Mono', ui-monospace, monospace; font-size: 13px; }
+.op-scroll { max-height: 420px; overflow: auto; }
 .op-filtros { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-bottom: 8px; font-size: 14px; }
 .op-filtros select { min-height: 44px; }
-.op-log { display: block; overflow-x: auto; }
+.op-parte label { display: block; font-size: 14px; margin-bottom: 6px; }
+.op-parte textarea { width: 100%; box-sizing: border-box; min-height: 120px; padding: 10px; border: 1px solid var(--border); border-radius: 8px; font: 13px/1.4 'DM Mono', ui-monospace, monospace; background: transparent; color: inherit; resize: vertical; }
+.op-parte [data-parte-vista] { margin: 10px 0; }
+.op-parte-fecha { margin: 0 0 6px; font-size: 14px; }
+.op-parte-avisos { margin: 6px 0 0; padding-left: 18px; color: #b54708; font-size: 14px; }
+.op-ayuda { margin: 8px 0 0; font-size: 13px; color: var(--muted-foreground); }
 @media (max-width: 720px) {
   .op-tabla.apila thead { display: none; }
   .op-tabla.apila tr { display: block; border-bottom: 1px solid var(--border); padding: 8px 0; }
   .op-tabla.apila td { display: flex; gap: 8px; border: 0; padding: 2px 0; }
   .op-tabla.apila td[data-c]:not([data-c=""])::before { content: attr(data-c); min-width: 96px; color: var(--muted-foreground); }
   .op-tabla.apila td:first-child { font-weight: 600; }
+  .op-kpi-valor { font-size: 20px; }
 }
+
+.op-nw { white-space: nowrap; }
