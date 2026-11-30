@@ -42,22 +42,23 @@
       const malas = lista.filter(([, f]) => f.fallosSeguidos).length;
       const atrasadas = lista.filter(([, f]) => !f.fallosSeguidos && f.atrasada).length;
       kpi('fuentes', `${lista.length - malas - atrasadas}/${lista.length}`, malas ? 'rojo' : atrasadas ? 'ambar' : 'verde', [malas && `${malas} fallan`, atrasadas && `${atrasadas} atrasadas`].filter(Boolean).join(' · ') || 'todas bien');
-      $('[data-op-fuentes-resumen]').textContent = `${lista.length} · primero las que fallan`;
-      const filas = lista
-        .sort(([, a], [, b]) => (b.fallosSeguidos || 0) - (a.fallosSeguidos || 0) || Number(!!b.atrasada) - Number(!!a.atrasada))
-        .map(([id, f]) => {
-          const estado = f.fallosSeguidos ? ['cerrado', `falla ×${f.fallosSeguidos}`] : f.atrasada ? ['restricciones', 'atrasada'] : ['abierto', 'bien'];
-          if (f.fallosSeguidos >= 3) acciones.push(`${f.nombre || id}: ${f.fallosSeguidos} fallos seguidos.`);
-          return `<tr class="${f.fallosSeguidos ? 'op-mal' : ''}"><td>${f.url ? `<a href="${esc(f.url)}" rel="noopener">${esc(f.nombre || id)}</a>` : esc(f.nombre || id)}</td><td data-c="Estado"><span class="op-chip op-${estado[0]}">${estado[1]}</span></td><td data-c="Última buena" class="num">${esc(horaAR(f.ultimaLecturaBuena))}</td><td data-c="Error"><small>${esc(f.ultimoError || '—')}</small></td></tr>`;
-        });
-      $('[data-op-fuentes] tbody').innerHTML = filas.join('') || '<tr><td colspan="4">Sin fuentes.</td></tr>';
-      $('[data-op-leido]').textContent = `leído de GitHub a las ${horaAR(new Date().toISOString())}`;
+      $('[data-op-fuentes-resumen]').textContent = malas + atrasadas ? `${malas + atrasadas} con problemas` : 'todas bien';
+      // Decisión 47: solo se ven las que tienen problemas; las que van bien, plegadas en una línea.
+      const fila = ([id, f]) => {
+        const estado = f.fallosSeguidos ? ['cerrado', `falla ×${f.fallosSeguidos}`] : f.atrasada ? ['restricciones', 'atrasada'] : ['abierto', 'bien'];
+        if (f.fallosSeguidos >= 3) acciones.push(`${f.nombre || id}: ${f.fallosSeguidos} fallos seguidos.`);
+        return `<details class="op-fila${f.fallosSeguidos ? ' op-mal' : ''}"><summary><b>${esc(f.nombre || id)}</b><span class="op-chip op-${estado[0]}">${estado[1]}</span></summary><div class="op-fila-cuerpo"><p>Última lectura buena: ${esc(horaAR(f.ultimaLecturaBuena))}${f.ultimoError ? ` · ${esc(f.ultimoError)}` : ''}${f.url ? ` · <a href="${esc(f.url)}" rel="noopener">abrir la fuente</a>` : ''}</p></div></details>`;
+      };
+      const conProblema = lista.filter(([, f]) => f.fallosSeguidos || f.atrasada);
+      const bien = lista.filter(([, f]) => !f.fallosSeguidos && !f.atrasada);
+      $('[data-op-fuentes]').innerHTML = conProblema.map(fila).join('') + (bien.length ? `<details class="op-fila"><summary><b>${bien.length} van bien</b><span class="op-chip op-abierto">bien</span></summary><div class="op-filas">${bien.map(fila).join('')}</div></details>` : '');
+      $('[data-op-leido]').textContent = `datos de las ${horaAR(new Date().toISOString())}`;
       accion();
     })
     .catch((e) => {
       kpi('vigilante', 'sin dato', 'gris', `no se pudo leer (${e.message})`);
       kpi('fuentes', 'sin dato', 'gris');
-      $('[data-op-fuentes] tbody').innerHTML = `<tr><td colspan="4">No se pudo leer vigilancia.json (${esc(e.message)}).</td></tr>`;
+      $('[data-op-fuentes]').innerHTML = `<p>No se pudo leer vigilancia.json (${esc(e.message)}).</p>`;
     });
 
   json(api('actions/workflows/vigia.yml/runs?per_page=1'))

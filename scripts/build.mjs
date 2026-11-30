@@ -2744,12 +2744,14 @@ function paginaOperacion() {
         return `${pais} · ${t.length > 90 ? t.slice(0, 88) + '…' : t}`;
       }) : [];
       const aviso = e.contradictoria ? 'partes opuestos' : e.fuenteCaida ? 'fuente no responde' : e.sinLados ? 'falta un lado' : '';
-      return `<tr class="${op === 'cerrado' ? 'op-mal' : ''}"><td>${esc(h.nombre)}</td><td data-c="Publicado"><span class="op-chip op-${op}">${esc(OPERATIVA[op].texto)}</span></td><td data-c="Confianza">${esc(e.confianza ? CONFIANZAS[e.confianza.nivel]?.texto || e.confianza.nivel : '—')}</td><td data-c="Lados">${lados.map(esc).join('<br>') || '—'}</td><td data-c="Horario" class="num op-nw">${esc(horarioCorto(h.id))}</td><td data-c="Aviso">${esc(aviso) || '—'}</td><td data-c=""><a href="${u(`/guia/${h.guia}/`)}">ficha</a></td></tr>`;
+      // Decisión 47: una fila corta por paso (nombre, estado, horario); el detalle se abre al tocarla.
+      const conf = e.confianza ? CONFIANZAS[e.confianza.nivel]?.texto || e.confianza.nivel : '';
+      return `<details class="op-fila${op === 'cerrado' ? ' op-mal' : ''}"><summary><b>${esc(h.nombre)}</b><span class="op-chip op-${op}">${esc(OPERATIVA[op].texto)}</span><span class="num op-nw op-dato">${esc(horarioCorto(h.id))}</span>${aviso ? `<span class="op-chip op-restricciones">${esc(aviso)}</span>` : ''}</summary><div class="op-fila-cuerpo"><ul>${lados.map((l) => `<li>${esc(l)}</li>`).join('')}</ul><p>${esc(conf)}${conf ? ' · ' : ''}<a href="${u(`/guia/${h.guia}/`)}">abrir la ficha</a></p></div></details>`;
     })
     .join('');
   const activosOp = AVISOS.avisos.filter((i) => i.estado === 'activa' && (i.gravedad || 'ambar') !== 'info');
   const filasAvisos = activosOp
-    .map((i) => `<tr class="${i.sinConfirmar ? 'op-mal' : ''}"><td>${esc(i.ubicacion)}</td><td data-c="Tipo">${esc(TIPOS_INCIDENCIA[i.tipo]?.[0] || i.tipo)}</td><td data-c="Fuente">${esc(AVISOS.fid(i))}</td><td data-c="Actualizado" class="num">${esc(i.actualizado || i.publicado || '—')}</td><td data-c="Estado">${i.sinConfirmar ? 'sin confirmar' : 'vigente'}</td><td data-c=""><a href="${u(`/avisos/#inc-${i.id}`)}">aviso ↗</a></td></tr>`)
+    .map((i) => `<details class="op-fila${i.sinConfirmar ? ' op-mal' : ''}"><summary><b>${esc(i.ubicacion)}</b><span class="op-chip op-restricciones">${esc(TIPOS_INCIDENCIA[i.tipo]?.[0] || i.tipo)}</span>${i.sinConfirmar ? '<span class="op-chip op-sin-confirmar">sin confirmar</span>' : ''}</summary><div class="op-fila-cuerpo"><p>Fuente: ${esc(AVISOS.fid(i))} · actualizado ${esc(fechaCorta(i.actualizado || i.publicado || HOY))} · <a href="${u(`/avisos/#inc-${i.id}`)}">ver el aviso</a></p></div></details>`)
     .join('');
   const pendientes = [...(festivosDoc.pendiente || []), 'Horarios del lado paraguayo y chileno de cada paso.'];
   const ocultos = incidencias.length - AVISOS.avisos.length;
@@ -2760,7 +2762,7 @@ function paginaOperacion() {
   const kpi = (id, titulo, valor, tono, pie = '') => `<div class="op-kpi" data-tono="${tono}"${id ? ` data-op-k="${id}"` : ''}><span class="op-kpi-titulo">${titulo}</span><strong class="op-kpi-valor">${valor}</strong><span class="op-kpi-pie">${pie}</span></div>`;
   return `
 <div class="op-dash operacion" data-repo="${esc(repo)}">
-  <header class="op-cabeza"><div><h1>Operación</h1><p>Solo lectura · horas de Argentina (España = +4 h) · <span data-op-leido>leyendo GitHub…</span></p></div><button type="button" class="op-recargar" onclick="location.reload()">Actualizar</button></header>
+  <header class="op-cabeza"><div><h1>Operación</h1><p>Horas de Argentina · <span data-op-leido>leyendo GitHub…</span></p></div><button type="button" class="op-recargar" onclick="location.reload()">Actualizar</button></header>
   <div class="op-kpis">
     ${kpi('vigilante', 'Vigilante', '…', 'gris')}
     ${kpi('vigia', 'Vigía', '…', 'gris')}
@@ -2772,26 +2774,23 @@ function paginaOperacion() {
   <p class="op-accion" data-op-accion hidden></p>
   <div class="op-grid">
     <div class="op-col">
-      <section class="op-card"><h2>Pasos <small>lo publicado y de dónde sale</small></h2>
-        <table class="op-tabla apila"><thead><tr><th>Paso</th><th>Publicado</th><th>Confianza</th><th>Lados</th><th>Horario</th><th>Aviso</th><th></th></tr></thead><tbody>${filasPasos}</tbody></table></section>
-      <section class="op-card"><h2>Avisos que limitan <small>${activosOp.length} en la web</small></h2>
-        <table class="op-tabla apila"><thead><tr><th>Lugar</th><th>Tipo</th><th>Fuente</th><th>Actualizado</th><th>Estado</th><th></th></tr></thead><tbody>${filasAvisos || '<tr><td colspan="6">Ninguno.</td></tr>'}</tbody></table></section>
+      <section class="op-card"><h2>Pasos <small>toca uno para ver cada lado</small></h2><div class="op-filas">${filasPasos}</div></section>
+      <details class="op-card op-plegable"><summary><h2>Avisos que limitan <small>${activosOp.length} en la web</small></h2></summary><div class="op-filas">${filasAvisos || '<p>Ninguno.</p>'}</div></details>
     </div>
     <div class="op-col">
       <section class="op-card op-parte" id="parte-chile"><h2>Parte de Chile <small>Jama y Sico</small></h2>
-        <label for="parte-texto">Pega el mensaje del canal de WhatsApp de la Unidad de Pasos Fronterizos (mantén pulsado el mensaje → Copiar).</label>
+        <label for="parte-texto">Pega aquí el mensaje del canal de WhatsApp.</label>
         <textarea id="parte-texto" data-parte-texto rows="5" placeholder="28/11/2026 🔴 Region de Antofagasta…"></textarea>
         <div data-parte-vista aria-live="polite"></div>
         <a class="op-boton" data-parte-enviar href="#parte-chile" aria-disabled="true">Enviar y publicar</a>
-        <p class="op-ayuda">Se abre GitHub con el aviso ya escrito: pulsa «Create». En unos minutos queda en la web y GitHub te contesta en el aviso qué ha cargado.</p></section>
-      <section class="op-card"><h2>Fuentes <small data-op-fuentes-resumen>en vivo</small></h2>
-        <table class="op-tabla apila" data-op-fuentes><thead><tr><th>Fuente</th><th>Estado</th><th>Última buena</th><th>Último error</th></tr></thead><tbody><tr><td colspan="4">Cargando…</td></tr></tbody></table></section>
-      <section class="op-card"><h2>Pendiente de verificar</h2><ul class="lista-datos">${pendientes.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></section>
+        <details class="op-ayuda"><summary>¿Cómo funciona?</summary><p>En WhatsApp, mantén pulsado el mensaje y elige Copiar. Al pulsar «Enviar y publicar» se abre GitHub con el aviso ya escrito: pulsa «Create». En unos minutos está en la web y GitHub te contesta en el aviso qué ha cargado.</p></details></section>
+      <section class="op-card"><h2>Fuentes <small data-op-fuentes-resumen>en vivo</small></h2><div class="op-filas" data-op-fuentes><p>Cargando…</p></div></section>
+      <details class="op-card op-plegable"><summary><h2>Pendiente de verificar <small>${pendientes.length}</small></h2></summary><ul class="lista-datos">${pendientes.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></details>
     </div>
   </div>
-  <section class="op-card"><h2>Registro <small>las 60 últimas lecturas de hoy y ayer</small></h2>
+  <details class="op-card op-plegable"><summary><h2>Registro del vigilante <small>últimas 60 lecturas</small></h2></summary>
     <div class="op-filtros"><select data-op-paso aria-label="Paso"><option value="">Todos los pasos</option></select><label><input type="checkbox" data-op-errores> solo errores</label><label><input type="checkbox" data-op-cambios> solo cambios</label> <a href="https://github.com/${repo}/tree/datos-vigilancia/registro">registro completo ↗</a></div>
-    <div class="op-scroll"><table class="op-tabla op-log num" data-op-registro><thead><tr><th>Hora AR</th><th>Paso</th><th>HTTP</th><th>Leído</th><th>Calculado → publicado</th></tr></thead><tbody><tr><td colspan="5">Cargando…</td></tr></tbody></table></div></section>
+    <div class="op-scroll"><table class="op-tabla op-log num" data-op-registro><thead><tr><th>Hora AR</th><th>Paso</th><th>HTTP</th><th>Leído</th><th>Calculado → publicado</th></tr></thead><tbody><tr><td colspan="5">Cargando…</td></tr></tbody></table></div></details>
   <details class="op-card op-plegable"><summary><h2>Detalle técnico de cada fuente</h2></summary>${detalleFuentesHTML}</details>
   <p class="nota-pie">Sin datos personales. Datos en vivo: rama <a href="https://github.com/${repo}/tree/datos-vigilancia">datos-vigilancia</a>. Web generada el ${esc(new Date().toISOString().slice(0, 16).replace('T', ' '))} UTC.</p>
 </div>`;

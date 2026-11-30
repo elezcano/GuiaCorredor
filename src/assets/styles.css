@@ -1873,3 +1873,19 @@ textarea.cot-inp { height: 88px; padding: 12px 14px; resize: vertical; }
 }
 
 .op-nw { white-space: nowrap; }
+/* Decisión 47: filas plegables del panel. Una línea corta; el detalle, al tocarla. */
+.op-filas { display: grid; }
+.op-fila { border-top: 1px solid var(--border); }
+.op-filas > .op-fila:first-child { border-top: 0; }
+.op-fila > summary { list-style: none; cursor: pointer; min-height: 44px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; padding: 6px 2px; }
+.op-fila > summary::-webkit-details-marker, .op-plegable > summary::-webkit-details-marker, .op-ayuda > summary::-webkit-details-marker { display: none; }
+.op-fila > summary::after { content: '▸'; margin-left: auto; color: var(--muted-foreground); }
+.op-fila[open] > summary::after { content: '▾'; }
+.op-fila.op-mal > summary { background: color-mix(in srgb, #f79009 8%, transparent); border-radius: 6px; }
+.op-fila .op-dato { color: var(--muted-foreground); font-family: 'DM Mono', ui-monospace, monospace; font-size: 13px; }
+.op-fila-cuerpo { padding: 0 2px 10px; font-size: 14px; color: var(--muted-foreground); }
+.op-fila-cuerpo ul { margin: 0 0 6px; padding-left: 18px; }
+.op-fila-cuerpo p { margin: 0; }
+.op-fila .op-filas { padding-left: 12px; }
+.op-ayuda summary { cursor: pointer; color: var(--accent, #1d6a8c); }
+.op-ayuda p { margin: 6px 0 0; }

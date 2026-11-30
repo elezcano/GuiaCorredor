@@ -99,7 +99,7 @@ const fallos = []; const ok = (c, m) => { if (!c) fallos.push(m); };
   await p.route(/raw\.githubusercontent\.com|api\.github\.com/, (r) => r.fulfill({ status: 200, contentType: 'application/json', body: r.request().url().includes('api.github.com') ? '[]' : '' }));
   await p.goto(B + '/operacion/');
   ok((await p.getAttribute('meta[name="robots"]', 'content')) === 'noindex, nofollow', 'operación: debe ser noindex');
-  ok((await p.$$('main table')).length >= 4 && /Pendiente de verificar/.test(await p.textContent('main')), 'operación: faltan tablas o pendientes');
+  ok((await p.$$('.op-filas .op-fila')).length >= 4 && (await p.$$('details.op-plegable')).length >= 3 && /Pendiente de verificar/.test(await p.textContent('main')), 'operación: faltan las filas de pasos o los plegables');
   ok(!(await p.$('footer a[href*="operacion"], nav a[href*="operacion"]')), 'operación: no debe salir en el menú ni en el pie');
   // Decisión 47: pegar el parte de Chile enseña lo que se cargará y prepara el aviso de GitHub.
   ok((await p.getAttribute('[data-parte-enviar]', 'aria-disabled')) === 'true', 'parte: sin texto, el botón no se puede usar');
