@@ -1148,6 +1148,23 @@
             "fecha": "2026-12-01",
             "alcance": "Leído automáticamente de la web oficial el 01/12 a las 08:48 (hora de Argentina): estado de Gendarmería «ABIERTO», horario 09:00-19:15."
           }
+        },
+        {
+          "lado": "CL",
+          "emisor": "Unidad de Pasos Fronterizos de Chile (Región de Antofagasta)",
+          "fuente": "upf-chile-canal",
+          "publicado": "2026-12-01",
+          "actualizado": "2026-12-01",
+          "evidencia": "oficial",
+          "validacion": "verificado",
+          "valor": "operativo",
+          "texto": "Habilitado para todo tipo de vehículos. Horario de atención del complejo (Unidad de Pasos Fronterizos): 08:00 a 20:00 h. Ruta CH-27 transitable. Vehículo Toyota abandonado, en el km 43.500, lado derecho de la berma, sin ruedas. Viento de 60 a 80 km/h.",
+          "verificacion": {
+            "verificadoPor": "responsable-editorial",
+            "rol": "responsable-editorial",
+            "fecha": "2026-12-01",
+            "alcance": "Cargado el 01/12/2026 desde el aviso #347 de GitHub, que el responsable editorial abrió desde /operacion/ con el texto del parte oficial de la Unidad de Pasos Fronterizos de Chile (Región de Antofagasta, canal de WhatsApp) del 01/12/2026, sin hora de publicación: Complejo Fronterizo Integrado JAMA · Estado: HABILITADO · Horario de atención · 08:00h a 20:00 h · Tipo de flujos: Todo tipo de vehículos · Ruta: CH-27 transitable. · Vehículo Toyota abandonado, en el km 43.500, lado derecho de la berma, sin ruedas. · Clima: Despejado variando a nubosidad parcial, viento entre 60 y 80 km/h."
+          }
         }
       ]
     },
@@ -1814,6 +1831,24 @@
             "rol": "vigilante",
             "fecha": "2026-11-30",
             "alcance": "Leído automáticamente de la web oficial el 30/11 a las 19:00 (hora de Argentina): estado de Gendarmería «CERRADO», horario 09:00-19:00."
+          }
+        },
+        {
+          "lado": "CL",
+          "emisor": "Unidad de Pasos Fronterizos de Chile (Región de Antofagasta)",
+          "fuente": "upf-chile-canal",
+          "publicado": "2026-12-01",
+          "actualizado": "2026-12-01",
+          "evidencia": "oficial",
+          "validacion": "verificado",
+          "valor": "restricciones",
+          "afecta": "carga",
+          "texto": "Habilitado solo para vehículos de pasajeros, particulares y camiones sin carga: no habilitado para camiones con carga. Horario de atención del complejo (Unidad de Pasos Fronterizos): 09:00 a 18:00 h. Ruta CH-23 transitable.",
+          "verificacion": {
+            "verificadoPor": "responsable-editorial",
+            "rol": "responsable-editorial",
+            "fecha": "2026-12-01",
+            "alcance": "Cargado el 01/12/2026 desde el aviso #347 de GitHub, que el responsable editorial abrió desde /operacion/ con el texto del parte oficial de la Unidad de Pasos Fronterizos de Chile (Región de Antofagasta, canal de WhatsApp) del 01/12/2026, sin hora de publicación: Complejo Fronterizo Integrado SICO · Estado: HABILITADO · Horario de atención · 09:00 a 18:00 · Tipo de flujo: vehículo de transporte de pasajeros, particulares y camiones sin carga. · Ruta: CH-23 transitable."
           }
         }
       ]
