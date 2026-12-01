@@ -1798,24 +1798,6 @@
         },
         {
           "lado": "AR",
-          "emisor": "Vialidad Nacional",
-          "valor": null,
-          "texto": "RN 51 tramo San Antonio De Los Cobres - Paso De Sico. Transitar con precaución maquinas trabjando en badenes con material.",
-          "hora": "08:30",
-          "fuente": "ar-seguridad-paso-sico",
-          "publicado": "2026-11-30",
-          "actualizado": "2026-11-30",
-          "evidencia": "oficial",
-          "validacion": "verificado",
-          "verificacion": {
-            "verificadoPor": "vigilante",
-            "rol": "vigilante",
-            "fecha": "2026-11-30",
-            "alcance": "Leído automáticamente de la web oficial el 30/11 a las 10:00 (hora de Argentina): aviso de Vialidad «HABILITADA»: RN 51 tramo San Antonio De Los Cobres - Paso De Sico. Transitar con precaución maquinas trabjando en badenes con material."
-          }
-        },
-        {
-          "lado": "AR",
           "emisor": "Gendarmería Nacional",
           "organismo": "ar-pasos",
           "valor": "cerrado",
@@ -1849,6 +1831,24 @@
             "rol": "responsable-editorial",
             "fecha": "2026-12-01",
             "alcance": "Cargado el 01/12/2026 desde el aviso #347 de GitHub, que el responsable editorial abrió desde /operacion/ con el texto del parte oficial de la Unidad de Pasos Fronterizos de Chile (Región de Antofagasta, canal de WhatsApp) del 01/12/2026, sin hora de publicación: Complejo Fronterizo Integrado SICO · Estado: HABILITADO · Horario de atención · 09:00 a 18:00 · Tipo de flujo: vehículo de transporte de pasajeros, particulares y camiones sin carga. · Ruta: CH-23 transitable."
+          }
+        },
+        {
+          "lado": "AR",
+          "emisor": "Vialidad Nacional",
+          "valor": null,
+          "texto": "RN 51 tramo San Antonio De Los Cobres - Paso De Sico. Transitar con precaución maquinas trabjando en badenes con material.",
+          "hora": "08:30",
+          "fuente": "ar-seguridad-paso-sico",
+          "publicado": "2026-12-01",
+          "actualizado": "2026-12-01",
+          "evidencia": "oficial",
+          "validacion": "verificado",
+          "verificacion": {
+            "verificadoPor": "vigilante",
+            "rol": "vigilante",
+            "fecha": "2026-12-01",
+            "alcance": "Leído automáticamente de la web oficial el 01/12 a las 11:00 (hora de Argentina): aviso de Vialidad «HABILITADA»: RN 51 tramo San Antonio De Los Cobres - Paso De Sico. Transitar con precaución maquinas trabjando en badenes con material."
           }
         }
       ]
