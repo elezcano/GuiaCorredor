@@ -467,7 +467,7 @@
       "ubicacion": "BOQUERON – Ramales",
       "tramo": "BOQUERON – Ramales",
       "tipo": "corte",
-      "estado": "activa",
+      "estado": "resuelta",
       "gravedad": "ambar",
       "resumen": "BOQUERON – Ramales: cerrado · MOPC 27/11 13:00",
       "descripcion": "BOQUERON – Ramales: Clausurada (P/T/T/V). Informe del MOPC del 27/11/2026, 13:00 (hora de Paraguay).",
@@ -477,16 +477,16 @@
       "fuente": "py-mopc-estado-rutas",
       "publicado": "2026-11-27",
       "horaFuente": "2026-11-27T16:00:00.000Z",
-      "actualizado": "2026-11-27",
+      "actualizado": "2026-12-01",
       "evidencia": "oficial",
       "validacion": "verificado",
       "verificacion": {
         "verificadoPor": "vigilante",
         "rol": "vigilante",
-        "fecha": "2026-11-27",
-        "alcance": "Leído automáticamente de la web oficial el 27/11 a las 15:00 (hora de Argentina): BOQUERON – Ramales: BOQUERON – Ramales: Clausurada (P/T/T/V). Informe del MOPC del 27/11/2026, 13:00 (hora de Paraguay).."
+        "fecha": "2026-12-01",
+        "alcance": "Leído automáticamente de la web oficial el 01/12 a las 08:01 (hora de Argentina): BOQUERON – Ramales: la fuente ya no lo lista."
       },
-      "ausencias": 1
+      "fin": "2026-12-01"
     },
     {
       "id": "mopc-ruta-boqueron-ramales-no-pavimentados-me-ph",
@@ -496,7 +496,7 @@
       "ubicacion": "Tramo: BOQUERON · RAMALES NO PAVIMENTADOS",
       "tramo": "BOQUERON · RAMALES NO PAVIMENTADOS",
       "tipo": "corte",
-      "estado": "activa",
+      "estado": "resuelta",
       "gravedad": "ambar",
       "resumen": "BOQUERON · RAMALES NO PAVIMENTADOS: cerrado por lluvia · MOPC 27/11 13:00",
       "descripcion": "BOQUERON · RAMALES NO PAVIMENTADOS: Clausurado para todo tipo de vehiculos por lluvia. Informe del MOPC del 27/11/2026, 13:00 (hora de Paraguay).",
@@ -506,16 +506,16 @@
       "fuente": "py-mopc-estado-rutas",
       "publicado": "2026-11-27",
       "horaFuente": "2026-11-27T16:00:00.000Z",
-      "actualizado": "2026-11-27",
+      "actualizado": "2026-12-01",
       "evidencia": "oficial",
       "validacion": "verificado",
       "verificacion": {
         "verificadoPor": "vigilante",
         "rol": "vigilante",
-        "fecha": "2026-11-27",
-        "alcance": "Leído automáticamente de la web oficial el 27/11 a las 15:00 (hora de Argentina): Tramo: BOQUERON · RAMALES NO PAVIMENTADOS: BOQUERON · RAMALES NO PAVIMENTADOS: Clausurado para todo tipo de vehiculos por lluvia. Informe del MOPC del 27/11/2026, 13:00 (hora de Paraguay).."
+        "fecha": "2026-12-01",
+        "alcance": "Leído automáticamente de la web oficial el 01/12 a las 08:01 (hora de Argentina): Tramo: BOQUERON · RAMALES NO PAVIMENTADOS: la fuente ya no lo lista."
       },
-      "ausencias": 1
+      "fin": "2026-12-01"
     },
     {
       "id": "vn-jujuy-rn9-s-s-de-jujuy-yala",
