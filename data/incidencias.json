@@ -625,6 +625,35 @@
         "alcance": "Leído automáticamente de la web oficial el 27/11 a las 02:00 (hora de Argentina): BR-267/MS: la fuente ya no lo lista."
       },
       "fin": "2026-11-27"
+    },
+    {
+      "id": "dnit-dnit-alerta-para-a-situacao-do-km-624-3-da-br-267-ms",
+      "paises": [
+        "BR"
+      ],
+      "ubicacion": "BR-267/MS",
+      "tramo": "BR-267/MS",
+      "tipo": "desvio",
+      "estado": "activa",
+      "gravedad": "ambar",
+      "resumen": "BR-267/MS: desvío · DNIT 30/11",
+      "descripcion": "BR-267/MS: Desvío, según el DNIT (alerta del 30/11/2026, 11:06, hora de Brasília). Texto oficial: «O DNIT informa que o desvio em construção no km 624,3 da BR-267/MS foi liberado para o tráfego de veículos assistenciais, como ambulâncias e viaturas do Corpo de Bombeiros e Policiais.»",
+      "tramos": [
+        "cg-pm"
+      ],
+      "fuente": "br-dnit-alertas",
+      "enlace": "https://www.gov.br/dnit/pt-br/central-de-conteudos/noticias-alerta-de-servicos/dnit-alerta-para-a-situacao-do-km-624-3-da-br-267-ms",
+      "publicado": "2026-11-30",
+      "horaFuente": "2026-11-30T14:06:00.000Z",
+      "actualizado": "2026-12-01",
+      "evidencia": "oficial",
+      "validacion": "verificado",
+      "verificacion": {
+        "verificadoPor": "vigilante",
+        "rol": "vigilante",
+        "fecha": "2026-12-01",
+        "alcance": "Leído automáticamente de la web oficial el 01/12 a las 00:00 (hora de Argentina): BR-267/MS: BR-267/MS: Desvío, según el DNIT (alerta del 30/11/2026, 11:06, hora de Brasília). Texto oficial: «O DNIT informa que o desvio em construção no km 624,3 da BR-267/MS foi liberado para o tráfego de veículos assistenciais, como ambulâncias e viaturas do Corpo de Bombeiros e Policiais.»."
+      }
     }
   ]
 }
