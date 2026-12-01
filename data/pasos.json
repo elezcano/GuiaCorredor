@@ -1060,24 +1060,6 @@
           }
         },
         {
-          "lado": "AR",
-          "emisor": "Vialidad Nacional",
-          "valor": null,
-          "texto": "RN 52 tramo Susques - Lte. con Chile.",
-          "hora": "09:00",
-          "fuente": "ar-seguridad-paso-jama",
-          "publicado": "2026-11-26",
-          "actualizado": "2026-11-26",
-          "evidencia": "oficial",
-          "validacion": "verificado",
-          "verificacion": {
-            "verificadoPor": "vigilante",
-            "rol": "vigilante",
-            "fecha": "2026-11-26",
-            "alcance": "Leído automáticamente de la web oficial el 26/11 a las 10:00 (hora de Argentina): aviso de Vialidad «HABILITADA»: RN 52 tramo Susques - Lte. con Chile."
-          }
-        },
-        {
           "lado": "CL",
           "emisor": "Unidad de Pasos Fronterizos de Chile (Región de Antofagasta)",
           "fuente": "upf-chile-canal",
@@ -1164,6 +1146,24 @@
             "rol": "responsable-editorial",
             "fecha": "2026-12-01",
             "alcance": "Cargado el 01/12/2026 desde el aviso #347 de GitHub, que el responsable editorial abrió desde /operacion/ con el texto del parte oficial de la Unidad de Pasos Fronterizos de Chile (Región de Antofagasta, canal de WhatsApp) del 01/12/2026, sin hora de publicación: Complejo Fronterizo Integrado JAMA · Estado: HABILITADO · Horario de atención · 08:00h a 20:00 h · Tipo de flujos: Todo tipo de vehículos · Ruta: CH-27 transitable. · Vehículo Toyota abandonado, en el km 43.500, lado derecho de la berma, sin ruedas. · Clima: Despejado variando a nubosidad parcial, viento entre 60 y 80 km/h."
+          }
+        },
+        {
+          "lado": "AR",
+          "emisor": "Vialidad Nacional",
+          "valor": null,
+          "texto": "RN 52 tramo Susques - Lte. con Chile.",
+          "hora": "09:00",
+          "fuente": "ar-seguridad-paso-jama",
+          "publicado": "2026-12-01",
+          "actualizado": "2026-12-01",
+          "evidencia": "oficial",
+          "validacion": "verificado",
+          "verificacion": {
+            "verificadoPor": "vigilante",
+            "rol": "vigilante",
+            "fecha": "2026-12-01",
+            "alcance": "Leído automáticamente de la web oficial el 01/12 a las 12:00 (hora de Argentina): aviso de Vialidad «HABILITADA»: RN 52 tramo Susques - Lte. con Chile."
           }
         }
       ]
