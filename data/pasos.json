@@ -1113,25 +1113,6 @@
           }
         },
         {
-          "lado": "AR",
-          "emisor": "Gendarmería Nacional",
-          "organismo": "ar-pasos",
-          "valor": "operativo",
-          "texto": "Abierto, horario 09:00–19:15 (hora de Argentina).",
-          "hora": "08:18",
-          "fuente": "ar-seguridad-paso-jama",
-          "publicado": "2026-12-01",
-          "actualizado": "2026-12-01",
-          "evidencia": "oficial",
-          "validacion": "verificado",
-          "verificacion": {
-            "verificadoPor": "vigilante",
-            "rol": "vigilante",
-            "fecha": "2026-12-01",
-            "alcance": "Leído automáticamente de la web oficial el 01/12 a las 08:48 (hora de Argentina): estado de Gendarmería «ABIERTO», horario 09:00-19:15."
-          }
-        },
-        {
           "lado": "CL",
           "emisor": "Unidad de Pasos Fronterizos de Chile (Región de Antofagasta)",
           "fuente": "upf-chile-canal",
@@ -1164,6 +1145,25 @@
             "rol": "vigilante",
             "fecha": "2026-12-01",
             "alcance": "Leído automáticamente de la web oficial el 01/12 a las 12:00 (hora de Argentina): aviso de Vialidad «HABILITADA»: RN 52 tramo Susques - Lte. con Chile."
+          }
+        },
+        {
+          "lado": "AR",
+          "emisor": "Gendarmería Nacional",
+          "organismo": "ar-pasos",
+          "valor": "operativo",
+          "texto": "Abierto, horario 09:00–19:15 (hora de Argentina).",
+          "hora": "12:05",
+          "fuente": "ar-seguridad-paso-jama",
+          "publicado": "2026-12-01",
+          "actualizado": "2026-12-01",
+          "evidencia": "oficial",
+          "validacion": "verificado",
+          "verificacion": {
+            "verificadoPor": "vigilante",
+            "rol": "vigilante",
+            "fecha": "2026-12-01",
+            "alcance": "Leído automáticamente de la web oficial el 01/12 a las 14:00 (hora de Argentina): estado de Gendarmería «ABIERTO», horario 09:00-19:15."
           }
         }
       ]
