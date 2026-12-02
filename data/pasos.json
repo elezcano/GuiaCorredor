@@ -311,17 +311,17 @@
           "organismo": "ar-pasos",
           "valor": "operativo",
           "texto": "Abierto, horario 07:00–20:00 (hora de Argentina).",
-          "hora": "20:34",
+          "hora": "09:07",
           "fuente": "ar-seguridad-paso-mision-la-paz",
-          "publicado": "2026-11-30",
-          "actualizado": "2026-11-30",
+          "publicado": "2026-12-02",
+          "actualizado": "2026-12-02",
           "evidencia": "oficial",
           "validacion": "verificado",
           "verificacion": {
             "verificadoPor": "vigilante",
             "rol": "vigilante",
-            "fecha": "2026-11-30",
-            "alcance": "Leído automáticamente de la web oficial el 30/11 a las 21:00 (hora de Argentina): estado de Gendarmería «ABIERTO», horario 07:00-20:00."
+            "fecha": "2026-12-02",
+            "alcance": "Leído automáticamente de la web oficial el 02/12 a las 10:00 (hora de Argentina): estado de Gendarmería «ABIERTO», horario 07:00-20:00."
           }
         }
       ]
@@ -1151,19 +1151,19 @@
           "lado": "AR",
           "emisor": "Gendarmería Nacional",
           "organismo": "ar-pasos",
-          "valor": null,
-          "texto": "Cierre de la jornada (fuera del horario 09:00–19:15, hora de Argentina).",
-          "hora": "20:14",
+          "valor": "operativo",
+          "texto": "Abierto, horario 09:00–19:15 (hora de Argentina).",
+          "hora": "09:04",
           "fuente": "ar-seguridad-paso-jama",
-          "publicado": "2026-12-01",
-          "actualizado": "2026-12-01",
+          "publicado": "2026-12-02",
+          "actualizado": "2026-12-02",
           "evidencia": "oficial",
           "validacion": "verificado",
           "verificacion": {
             "verificadoPor": "vigilante",
             "rol": "vigilante",
-            "fecha": "2026-12-01",
-            "alcance": "Leído automáticamente de la web oficial el 01/12 a las 22:00 (hora de Argentina): estado de Gendarmería «CERRADO», horario 09:00-19:15."
+            "fecha": "2026-12-02",
+            "alcance": "Leído automáticamente de la web oficial el 02/12 a las 10:00 (hora de Argentina): estado de Gendarmería «ABIERTO», horario 09:00-19:15."
           }
         }
       ]
@@ -1832,24 +1832,6 @@
         },
         {
           "lado": "AR",
-          "emisor": "Vialidad Nacional",
-          "valor": null,
-          "texto": "RN 51 tramo San Antonio De Los Cobres - Paso De Sico. Transitar con precaución maquinas trabjando en badenes con material.",
-          "hora": "08:30",
-          "fuente": "ar-seguridad-paso-sico",
-          "publicado": "2026-12-01",
-          "actualizado": "2026-12-01",
-          "evidencia": "oficial",
-          "validacion": "verificado",
-          "verificacion": {
-            "verificadoPor": "vigilante",
-            "rol": "vigilante",
-            "fecha": "2026-12-01",
-            "alcance": "Leído automáticamente de la web oficial el 01/12 a las 11:00 (hora de Argentina): aviso de Vialidad «HABILITADA»: RN 51 tramo San Antonio De Los Cobres - Paso De Sico. Transitar con precaución maquinas trabjando en badenes con material."
-          }
-        },
-        {
-          "lado": "AR",
           "emisor": "Gendarmería Nacional",
           "organismo": "ar-pasos",
           "valor": "operativo",
@@ -1865,6 +1847,24 @@
             "rol": "vigilante",
             "fecha": "2026-12-02",
             "alcance": "Leído automáticamente de la web oficial el 02/12 a las 09:01 (hora de Argentina): estado de Gendarmería «ABIERTO», horario 09:00-19:00."
+          }
+        },
+        {
+          "lado": "AR",
+          "emisor": "Vialidad Nacional",
+          "valor": null,
+          "texto": "RN 51 tramo San Antonio De Los Cobres - Paso De Sico. Transitar con precaución maquinas trabjando en badenes con material.",
+          "hora": "08:30",
+          "fuente": "ar-seguridad-paso-sico",
+          "publicado": "2026-12-02",
+          "actualizado": "2026-12-02",
+          "evidencia": "oficial",
+          "validacion": "verificado",
+          "verificacion": {
+            "verificadoPor": "vigilante",
+            "rol": "vigilante",
+            "fecha": "2026-12-02",
+            "alcance": "Leído automáticamente de la web oficial el 02/12 a las 10:00 (hora de Argentina): aviso de Vialidad «HABILITADA»: RN 51 tramo San Antonio De Los Cobres - Paso De Sico. Transitar con precaución maquinas trabjando en badenes con material."
           }
         }
       ]
