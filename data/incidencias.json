@@ -469,14 +469,14 @@
       "tipo": "corte",
       "estado": "activa",
       "gravedad": "ambar",
-      "resumen": "BOQUERON – Ramales: cerrado · MOPC 03/12 07:00",
-      "descripcion": "BOQUERON – Ramales: Clausurada (P/T/T/V). Informe del MOPC del 03/12/2026, 07:00 (hora de Paraguay).",
+      "resumen": "BOQUERON – Ramales: cerrado · MOPC 03/12 13:00",
+      "descripcion": "BOQUERON – Ramales: Clausurada (P/T/T/V). Informe del MOPC del 03/12/2026, 13:00 (hora de Paraguay).",
       "tramos": [
         "me-ph"
       ],
       "fuente": "py-mopc-estado-rutas",
       "publicado": "2026-12-03",
-      "horaFuente": "2026-12-03T10:00:00.000Z",
+      "horaFuente": "2026-12-03T16:00:00.000Z",
       "actualizado": "2026-12-03",
       "evidencia": "oficial",
       "validacion": "verificado",
@@ -484,7 +484,7 @@
         "verificadoPor": "vigilante",
         "rol": "vigilante",
         "fecha": "2026-12-03",
-        "alcance": "Leído automáticamente de la web oficial el 03/12 a las 09:00 (hora de Argentina): BOQUERON – Ramales: BOQUERON – Ramales: Clausurada (P/T/T/V). Informe del MOPC del 03/12/2026, 07:00 (hora de Paraguay).."
+        "alcance": "Leído automáticamente de la web oficial el 03/12 a las 14:01 (hora de Argentina): BOQUERON – Ramales: BOQUERON – Ramales: Clausurada (P/T/T/V). Informe del MOPC del 03/12/2026, 13:00 (hora de Paraguay).."
       }
     },
     {
@@ -665,14 +665,14 @@
       "tipo": "corte",
       "estado": "activa",
       "gravedad": "ambar",
-      "resumen": "BOQUERON · RAMALES NO PAVIMENTDOS: cerrado por lluvia · MOPC 03/12 07:00",
-      "descripcion": "BOQUERON · RAMALES NO PAVIMENTDOS: Clausurado para todo tipo de vehiculos por lluvia. Informe del MOPC del 03/12/2026, 07:00 (hora de Paraguay).",
+      "resumen": "BOQUERON · RAMALES NO PAVIMENTDOS: cerrado por lluvia · MOPC 03/12 13:00",
+      "descripcion": "BOQUERON · RAMALES NO PAVIMENTDOS: Clausurado para todo tipo de vehiculos por lluvia. Informe del MOPC del 03/12/2026, 13:00 (hora de Paraguay).",
       "tramos": [
         "me-ph"
       ],
       "fuente": "py-mopc-estado-rutas",
       "publicado": "2026-12-03",
-      "horaFuente": "2026-12-03T10:00:00.000Z",
+      "horaFuente": "2026-12-03T16:00:00.000Z",
       "actualizado": "2026-12-03",
       "evidencia": "oficial",
       "validacion": "verificado",
@@ -680,7 +680,7 @@
         "verificadoPor": "vigilante",
         "rol": "vigilante",
         "fecha": "2026-12-03",
-        "alcance": "Leído automáticamente de la web oficial el 03/12 a las 09:00 (hora de Argentina): Tramo: BOQUERON · RAMALES NO PAVIMENTDOS: BOQUERON · RAMALES NO PAVIMENTDOS: Clausurado para todo tipo de vehiculos por lluvia. Informe del MOPC del 03/12/2026, 07:00 (hora de Paraguay).."
+        "alcance": "Leído automáticamente de la web oficial el 03/12 a las 14:01 (hora de Argentina): Tramo: BOQUERON · RAMALES NO PAVIMENTDOS: BOQUERON · RAMALES NO PAVIMENTDOS: Clausurado para todo tipo de vehiculos por lluvia. Informe del MOPC del 03/12/2026, 13:00 (hora de Paraguay).."
       }
     }
   ]
