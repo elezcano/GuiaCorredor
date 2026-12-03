@@ -386,19 +386,19 @@
       "tipo": "otro",
       "estado": "activa",
       "gravedad": "info",
-      "descripcion": "RN 51 (San Antonio De Los Cobres - Paso De Sico): Transitar con precaución maquinas trabjando en badenes con material.",
+      "descripcion": "RN 51 (San Antonio De Los Cobres - Paso De Sico): Transitar con precaución. Desvíos por obras en las secciones 2 y 3.",
       "paso": "sico",
       "fuente": "ar-vialidad-estado-rutas",
-      "publicado": "2026-11-16",
-      "horaFuente": "2026-11-16T11:30:00.000Z",
-      "actualizado": "2026-11-17",
+      "publicado": "2026-12-03",
+      "horaFuente": "2026-12-03T11:30:00.000Z",
+      "actualizado": "2026-12-03",
       "evidencia": "oficial",
       "validacion": "verificado",
       "verificacion": {
         "verificadoPor": "vigilante",
         "rol": "vigilante",
-        "fecha": "2026-11-17",
-        "alcance": "Leído automáticamente de la web oficial el 17/11 a las 18:12 (hora de Argentina): RN 51, San Antonio De Los Cobres - Paso De Sico (Salta): RN 51 (San Antonio De Los Cobres - Paso De Sico): Transitar con precaución maquinas trabjando en badenes con material.."
+        "fecha": "2026-12-03",
+        "alcance": "Leído automáticamente de la web oficial el 03/12 a las 09:00 (hora de Argentina): RN 51, San Antonio De Los Cobres - Paso De Sico (Salta): RN 51 (San Antonio De Los Cobres - Paso De Sico): Transitar con precaución. Desvíos por obras en las secciones 2 y 3.."
       }
     },
     {
@@ -467,26 +467,25 @@
       "ubicacion": "BOQUERON – Ramales",
       "tramo": "BOQUERON – Ramales",
       "tipo": "corte",
-      "estado": "resuelta",
+      "estado": "activa",
       "gravedad": "ambar",
-      "resumen": "BOQUERON – Ramales: cerrado · MOPC 27/11 13:00",
-      "descripcion": "BOQUERON – Ramales: Clausurada (P/T/T/V). Informe del MOPC del 27/11/2026, 13:00 (hora de Paraguay).",
+      "resumen": "BOQUERON – Ramales: cerrado · MOPC 03/12 07:00",
+      "descripcion": "BOQUERON – Ramales: Clausurada (P/T/T/V). Informe del MOPC del 03/12/2026, 07:00 (hora de Paraguay).",
       "tramos": [
         "me-ph"
       ],
       "fuente": "py-mopc-estado-rutas",
-      "publicado": "2026-11-27",
-      "horaFuente": "2026-11-27T16:00:00.000Z",
-      "actualizado": "2026-12-01",
+      "publicado": "2026-12-03",
+      "horaFuente": "2026-12-03T10:00:00.000Z",
+      "actualizado": "2026-12-03",
       "evidencia": "oficial",
       "validacion": "verificado",
       "verificacion": {
         "verificadoPor": "vigilante",
         "rol": "vigilante",
-        "fecha": "2026-12-01",
-        "alcance": "Leído automáticamente de la web oficial el 01/12 a las 08:01 (hora de Argentina): BOQUERON – Ramales: la fuente ya no lo lista."
-      },
-      "fin": "2026-12-01"
+        "fecha": "2026-12-03",
+        "alcance": "Leído automáticamente de la web oficial el 03/12 a las 09:00 (hora de Argentina): BOQUERON – Ramales: BOQUERON – Ramales: Clausurada (P/T/T/V). Informe del MOPC del 03/12/2026, 07:00 (hora de Paraguay).."
+      }
     },
     {
       "id": "mopc-ruta-boqueron-ramales-no-pavimentados-me-ph",
@@ -653,6 +652,34 @@
         "rol": "vigilante",
         "fecha": "2026-12-01",
         "alcance": "Leído automáticamente de la web oficial el 01/12 a las 00:00 (hora de Argentina): BR-267/MS: BR-267/MS: Desvío, según el DNIT (alerta del 30/11/2026, 11:06, hora de Brasília). Texto oficial: «O DNIT informa que o desvio em construção no km 624,3 da BR-267/MS foi liberado para o tráfego de veículos assistenciais, como ambulâncias e viaturas do Corpo de Bombeiros e Policiais.»."
+      }
+    },
+    {
+      "id": "mopc-ruta-boqueron-ramales-no-pavimentdos-me-ph",
+      "paises": [
+        "PY"
+      ],
+      "ubicacion": "Tramo: BOQUERON · RAMALES NO PAVIMENTDOS",
+      "tramo": "BOQUERON · RAMALES NO PAVIMENTDOS",
+      "tipo": "corte",
+      "estado": "activa",
+      "gravedad": "ambar",
+      "resumen": "BOQUERON · RAMALES NO PAVIMENTDOS: cerrado por lluvia · MOPC 03/12 07:00",
+      "descripcion": "BOQUERON · RAMALES NO PAVIMENTDOS: Clausurado para todo tipo de vehiculos por lluvia. Informe del MOPC del 03/12/2026, 07:00 (hora de Paraguay).",
+      "tramos": [
+        "me-ph"
+      ],
+      "fuente": "py-mopc-estado-rutas",
+      "publicado": "2026-12-03",
+      "horaFuente": "2026-12-03T10:00:00.000Z",
+      "actualizado": "2026-12-03",
+      "evidencia": "oficial",
+      "validacion": "verificado",
+      "verificacion": {
+        "verificadoPor": "vigilante",
+        "rol": "vigilante",
+        "fecha": "2026-12-03",
+        "alcance": "Leído automáticamente de la web oficial el 03/12 a las 09:00 (hora de Argentina): Tramo: BOQUERON · RAMALES NO PAVIMENTDOS: BOQUERON · RAMALES NO PAVIMENTDOS: Clausurado para todo tipo de vehiculos por lluvia. Informe del MOPC del 03/12/2026, 07:00 (hora de Paraguay).."
       }
     }
   ]
