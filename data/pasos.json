@@ -1916,9 +1916,9 @@
           "lado": "AR",
           "emisor": "Gendarmería Nacional",
           "organismo": "ar-pasos",
-          "valor": "operativo",
-          "texto": "Abierto, horario 09:00–19:00 (hora de Argentina).",
-          "hora": "10:38",
+          "valor": null,
+          "texto": "Cierre de la jornada (fuera del horario 09:00–19:00, hora de Argentina).",
+          "hora": "19:04",
           "fuente": "ar-seguridad-paso-sico",
           "publicado": "2026-12-05",
           "actualizado": "2026-12-05",
@@ -1928,7 +1928,7 @@
             "verificadoPor": "vigilante",
             "rol": "vigilante",
             "fecha": "2026-12-05",
-            "alcance": "Leído automáticamente de la web oficial el 05/12 a las 11:00 (hora de Argentina): estado de Gendarmería «ABIERTO», horario 09:00-19:00."
+            "alcance": "Leído automáticamente de la web oficial el 05/12 a las 20:00 (hora de Argentina): estado de Gendarmería «CERRADO», horario 09:00-19:00."
           }
         }
       ]
