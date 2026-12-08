@@ -470,23 +470,23 @@
       "estado": "activa",
       "gravedad": "ambar",
       "afecta": "carga",
-      "resumen": "BOQUERON – Ramales: cerrado a camiones · MOPC 05/12 07:00",
-      "descripcion": "BOQUERON – Ramales: No habilitado para carga. Clausurada para vehículos pesados (P/V/P). Informe del MOPC del 05/12/2026, 07:00 (hora de Paraguay).",
+      "resumen": "BOQUERON – Ramales: cerrado a camiones · MOPC 08/12 07:00",
+      "descripcion": "BOQUERON – Ramales: No habilitado para carga. Clausurada para vehículos pesados (P/V/P). Informe del MOPC del 08/12/2026, 07:00 (hora de Paraguay).",
       "tramos": [
         "me-ph"
       ],
       "fuente": "py-mopc-estado-rutas",
-      "publicado": "2026-12-05",
-      "horaFuente": "2026-12-05T10:00:00.000Z",
+      "publicado": "2026-12-08",
+      "horaFuente": "2026-12-08T10:00:00.000Z",
       "impacto": "No habilitado para carga: el MOPC lo cierra a vehículos pesados.",
-      "actualizado": "2026-12-05",
+      "actualizado": "2026-12-08",
       "evidencia": "oficial",
       "validacion": "verificado",
       "verificacion": {
         "verificadoPor": "vigilante",
         "rol": "vigilante",
-        "fecha": "2026-12-05",
-        "alcance": "Leído automáticamente de la web oficial el 05/12 a las 09:00 (hora de Argentina): BOQUERON – Ramales: BOQUERON – Ramales: No habilitado para carga. Clausurada para vehículos pesados (P/V/P). Informe del MOPC del 05/12/2026, 07:00 (hora de Paraguay).."
+        "fecha": "2026-12-08",
+        "alcance": "Leído automáticamente de la web oficial el 08/12 a las 09:01 (hora de Argentina): BOQUERON – Ramales: BOQUERON – Ramales: No habilitado para carga. Clausurada para vehículos pesados (P/V/P). Informe del MOPC del 08/12/2026, 07:00 (hora de Paraguay).."
       }
     },
     {
@@ -668,23 +668,23 @@
       "estado": "activa",
       "gravedad": "ambar",
       "afecta": "carga",
-      "resumen": "BOQUERON · RAMALES NO PAVIMENTDOS: cerrado por lluvia · MOPC 05/12 07:00",
-      "descripcion": "BOQUERON · RAMALES NO PAVIMENTDOS: No habilitado para carga. Clausurado vehiculos pesados por lluvia. Informe del MOPC del 05/12/2026, 07:00 (hora de Paraguay).",
+      "resumen": "BOQUERON · RAMALES NO PAVIMENTDOS: cerrado por lluvia · MOPC 08/12 07:00",
+      "descripcion": "BOQUERON · RAMALES NO PAVIMENTDOS: No habilitado para carga. Clausurado vehiculos pesados por lluvia. Informe del MOPC del 08/12/2026, 07:00 (hora de Paraguay).",
       "tramos": [
         "me-ph"
       ],
       "fuente": "py-mopc-estado-rutas",
-      "publicado": "2026-12-05",
-      "horaFuente": "2026-12-05T10:00:00.000Z",
+      "publicado": "2026-12-08",
+      "horaFuente": "2026-12-08T10:00:00.000Z",
       "impacto": "No habilitado para carga: el MOPC lo cierra a vehículos pesados.",
-      "actualizado": "2026-12-05",
+      "actualizado": "2026-12-08",
       "evidencia": "oficial",
       "validacion": "verificado",
       "verificacion": {
         "verificadoPor": "vigilante",
         "rol": "vigilante",
-        "fecha": "2026-12-05",
-        "alcance": "Leído automáticamente de la web oficial el 05/12 a las 09:00 (hora de Argentina): Tramo: BOQUERON · RAMALES NO PAVIMENTDOS: BOQUERON · RAMALES NO PAVIMENTDOS: No habilitado para carga. Clausurado vehiculos pesados por lluvia. Informe del MOPC del 05/12/2026, 07:00 (hora de Paraguay).."
+        "fecha": "2026-12-08",
+        "alcance": "Leído automáticamente de la web oficial el 08/12 a las 09:01 (hora de Argentina): Tramo: BOQUERON · RAMALES NO PAVIMENTDOS: BOQUERON · RAMALES NO PAVIMENTDOS: No habilitado para carga. Clausurado vehiculos pesados por lluvia. Informe del MOPC del 08/12/2026, 07:00 (hora de Paraguay).."
       }
     }
   ]
