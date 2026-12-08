@@ -1188,10 +1188,10 @@
         }
       },
       "estado": {
-        "valor": "pendiente",
-        "texto": "Sin confirmar: a las 10:00 (hora de Argentina) Gendarmería sigue marcando el cierre de la noche (parte del 07/12, 19:15) y no ha publicado la apertura desde entonces.",
+        "valor": "operativo",
+        "texto": "Abierto de 09:00–19:00 (hora de Argentina), según Gendarmería (parte del 08/12, 09:38).",
         "fuente": "ar-seguridad-paso-sico",
-        "publicado": "2026-12-07",
+        "publicado": "2026-12-08",
         "actualizado": "2026-12-08",
         "evidencia": "oficial",
         "validacion": "verificado",
@@ -1199,9 +1199,9 @@
           "verificadoPor": "vigilante",
           "rol": "vigilante",
           "fecha": "2026-12-08",
-          "alcance": "Leído automáticamente de la web oficial el 08/12 a las 10:00 (hora de Argentina): estado de Gendarmería «CERRADO», Vialidad «HABILITADA»."
+          "alcance": "Leído automáticamente de la web oficial el 08/12 a las 11:00 (hora de Argentina): estado de Gendarmería «ABIERTO», Vialidad «HABILITADA»."
         },
-        "consultado": "2026-12-08T13:00:30.197Z"
+        "consultado": "2026-12-08T14:00:28.687Z"
       },
       "horarios": [
         {
@@ -1827,6 +1827,22 @@
             "fecha": "2026-12-07",
             "alcance": "Leído automáticamente de la web oficial el 07/12 a las 09:00 (hora de Argentina): estado de Gendarmería «ABIERTO», Vialidad «HABILITADA»."
           }
+        },
+        {
+          "fecha": "2026-12-07",
+          "valor": "pendiente",
+          "texto": "Sin confirmar: a las 10:00 (hora de Argentina) Gendarmería sigue marcando el cierre de la noche (parte del 07/12, 19:15) y no ha publicado la apertura desde entonces.",
+          "fuente": "ar-seguridad-paso-sico",
+          "publicado": "2026-12-07",
+          "actualizado": "2026-12-08",
+          "evidencia": "oficial",
+          "validacion": "verificado",
+          "verificacion": {
+            "verificadoPor": "vigilante",
+            "rol": "vigilante",
+            "fecha": "2026-12-08",
+            "alcance": "Leído automáticamente de la web oficial el 08/12 a las 10:00 (hora de Argentina): estado de Gendarmería «CERRADO», Vialidad «HABILITADA»."
+          }
         }
       ],
       "controles": [
@@ -1996,19 +2012,19 @@
           "lado": "AR",
           "emisor": "Gendarmería Nacional",
           "organismo": "ar-pasos",
-          "valor": null,
-          "texto": "Cierre de la jornada (fuera del horario 09:00–19:00, hora de Argentina).",
-          "hora": "19:15",
+          "valor": "operativo",
+          "texto": "Abierto, horario 09:00–19:00 (hora de Argentina).",
+          "hora": "09:38",
           "fuente": "ar-seguridad-paso-sico",
-          "publicado": "2026-12-07",
-          "actualizado": "2026-12-07",
+          "publicado": "2026-12-08",
+          "actualizado": "2026-12-08",
           "evidencia": "oficial",
           "validacion": "verificado",
           "verificacion": {
             "verificadoPor": "vigilante",
             "rol": "vigilante",
-            "fecha": "2026-12-07",
-            "alcance": "Leído automáticamente de la web oficial el 07/12 a las 19:51 (hora de Argentina): estado de Gendarmería «CERRADO», horario 09:00-19:00."
+            "fecha": "2026-12-08",
+            "alcance": "Leído automáticamente de la web oficial el 08/12 a las 11:00 (hora de Argentina): estado de Gendarmería «ABIERTO», horario 09:00-19:00."
           }
         }
       ]
