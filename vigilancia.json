@@ -1,12 +1,12 @@
 {
  "nota": "Estado del vigilante (scripts/vigilante.mjs). Lo escribe cada pasada.",
- "ultimaPasada": "2026-12-09T20:00:56.758Z",
+ "ultimaPasada": "2026-12-09T21:01:46.828Z",
  "fuentes": {
   "ar-seguridad-paso-jama": {
    "nombre": "Paso de Jama (Ministerio de Seguridad)",
    "url": "https://www.argentina.gob.ar/seguridad/pasosinternacionales/detalle/ruta/19/Jama",
-   "ultimoIntento": "2026-12-09T20:00:56.758Z",
-   "ultimaLecturaBuena": "2026-12-09T20:00:56.758Z",
+   "ultimoIntento": "2026-12-09T21:01:46.828Z",
+   "ultimaLecturaBuena": "2026-12-09T21:01:46.828Z",
    "fallosSeguidos": 0,
    "ultimoError": null,
    "atrasada": false
@@ -14,8 +14,8 @@
   "ar-seguridad-paso-sico": {
    "nombre": "Paso de Sico (Ministerio de Seguridad)",
    "url": "https://www.argentina.gob.ar/seguridad/pasosinternacionales/detalle/ruta/20/Sico",
-   "ultimoIntento": "2026-12-09T20:00:56.758Z",
-   "ultimaLecturaBuena": "2026-12-09T20:00:56.758Z",
+   "ultimoIntento": "2026-12-09T21:01:46.828Z",
+   "ultimaLecturaBuena": "2026-12-09T21:01:46.828Z",
    "fallosSeguidos": 0,
    "ultimoError": null,
    "atrasada": false
@@ -23,8 +23,8 @@
   "ar-seguridad-paso-mision-la-paz": {
    "nombre": "Pozo Hondo – Misión La Paz (Ministerio de Seguridad)",
    "url": "https://www.argentina.gob.ar/seguridad/pasosinternacionales/detalle/ruta/72/Misi%C3%B3n-La-Paz-Pozo-Hondo",
-   "ultimoIntento": "2026-12-09T20:00:56.758Z",
-   "ultimaLecturaBuena": "2026-12-09T20:00:56.758Z",
+   "ultimoIntento": "2026-12-09T21:01:46.828Z",
+   "ultimaLecturaBuena": "2026-12-09T21:01:46.828Z",
    "fallosSeguidos": 0,
    "ultimoError": null,
    "atrasada": false
@@ -32,8 +32,8 @@
   "ar-vialidad-estado-rutas": {
    "nombre": "Carreteras de Argentina (Vialidad Nacional)",
    "url": "https://www.argentina.gob.ar/transporte/vialidad-nacional/estado-de-rutas",
-   "ultimoIntento": "2026-12-09T20:00:56.758Z",
-   "ultimaLecturaBuena": "2026-12-09T20:00:56.758Z",
+   "ultimoIntento": "2026-12-09T21:01:46.828Z",
+   "ultimaLecturaBuena": "2026-12-09T21:01:46.828Z",
    "fallosSeguidos": 0,
    "ultimoError": null,
    "atrasada": false,
@@ -42,8 +42,8 @@
   "cl-vialidad-siemop": {
    "nombre": "Carreteras de Chile (Vialidad, MOP)",
    "url": "https://sitministerial.maps.arcgis.com/apps/webappviewer/index.html?id=500fa188342a4b6cb9acd7b96d5a12d0",
-   "ultimoIntento": "2026-12-09T20:00:56.758Z",
-   "ultimaLecturaBuena": "2026-12-09T20:00:56.758Z",
+   "ultimoIntento": "2026-12-09T21:01:46.828Z",
+   "ultimaLecturaBuena": "2026-12-09T21:01:46.828Z",
    "fallosSeguidos": 0,
    "ultimoError": null,
    "atrasada": false,
@@ -52,9 +52,9 @@
   "py-mopc-estado-rutas": {
    "nombre": "Carreteras de Paraguay (MOPC)",
    "url": "https://mopc.gov.py/servicios/estado-de-las-rutas/",
-   "ultimoIntento": "2026-12-09T20:00:56.758Z",
+   "ultimoIntento": "2026-12-09T21:01:46.828Z",
    "ultimaLecturaBuena": "2026-12-09T12:00:54.843Z",
-   "fallosSeguidos": 8,
+   "fallosSeguidos": 9,
    "ultimoError": "el último informe del MOPC es del 08/12/2026: falta el del último día laborable",
    "atrasada": true,
    "ultimaPublicacion": "2026-12-08T10:00:00.000Z",
@@ -63,10 +63,10 @@
   "br-dnit-alertas": {
    "nombre": "Carreteras de Brasil (DNIT)",
    "url": "https://www.gov.br/dnit/pt-br/central-de-conteudos/noticias-alerta-de-servicos",
-   "ultimoIntento": "2026-12-09T20:00:56.758Z",
+   "ultimoIntento": "2026-12-09T21:01:46.828Z",
    "ultimaLecturaBuena": "2026-12-09T20:00:56.758Z",
-   "fallosSeguidos": 0,
-   "ultimoError": null,
+   "fallosSeguidos": 1,
+   "ultimoError": "fetch failed",
    "atrasada": false,
    "ultimaPublicacion": "2026-12-09T13:39:00.000Z"
   }
@@ -205,9 +205,9 @@
    },
    "2026-12-09": {
     "clase": "abierto",
-    "lecturas": 8,
+    "lecturas": 9,
     "desde": "10:00",
-    "hasta": "17:00"
+    "hasta": "18:00"
    }
   },
   "sico": {
@@ -327,9 +327,9 @@
    },
    "2026-12-09": {
     "clase": "abierto",
-    "lecturas": 9,
+    "lecturas": 10,
     "desde": "09:00",
-    "hasta": "17:00"
+    "hasta": "18:00"
    }
   }
  }
