@@ -1153,7 +1153,7 @@
           "organismo": "ar-pasos",
           "valor": "operativo",
           "texto": "Abierto, horario 09:00–19:15 (hora de Argentina).",
-          "hora": "08:46",
+          "hora": "12:41",
           "fuente": "ar-seguridad-paso-jama",
           "publicado": "2026-12-12",
           "actualizado": "2026-12-12",
@@ -1163,7 +1163,7 @@
             "verificadoPor": "vigilante",
             "rol": "vigilante",
             "fecha": "2026-12-12",
-            "alcance": "Leído automáticamente de la web oficial el 12/12 a las 10:00 (hora de Argentina): estado de Gendarmería «ABIERTO», horario 09:00-19:15."
+            "alcance": "Leído automáticamente de la web oficial el 12/12 a las 14:00 (hora de Argentina): estado de Gendarmería «ABIERTO», horario 09:00-19:15."
           }
         }
       ]
