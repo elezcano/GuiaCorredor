@@ -726,23 +726,23 @@
       "ubicacion": "RN 9, Yala - Volcán (Jujuy)",
       "tramo": "RN 9: Yala - Volcán · pavimento",
       "tipo": "otro",
-      "estado": "activa",
+      "estado": "resuelta",
       "gravedad": "info",
       "descripcion": "RN 9 (Yala - Volcán): Tramo Concesionado AUTOVIA DEL NOA, Emergencias 0800-122-1144.",
       "paso": "jama",
       "fuente": "ar-vialidad-estado-rutas",
       "publicado": "2026-12-16",
       "horaFuente": "2026-12-16T12:00:00.000Z",
-      "actualizado": "2026-12-16",
+      "actualizado": "2026-12-17",
       "evidencia": "oficial",
       "validacion": "verificado",
       "verificacion": {
         "verificadoPor": "vigilante",
         "rol": "vigilante",
-        "fecha": "2026-12-16",
-        "alcance": "Leído automáticamente de la web oficial el 16/12 a las 13:01 (hora de Argentina): RN 9, Yala - Volcán (Jujuy): RN 9 (Yala - Volcán): Tramo Concesionado AUTOVIA DEL NOA, Emergencias 0800-122-1144.."
+        "fecha": "2026-12-17",
+        "alcance": "Leído automáticamente de la web oficial el 17/12 a las 11:00 (hora de Argentina): RN 9, Yala - Volcán (Jujuy): la fuente ya no lo lista."
       },
-      "ausencias": 1
+      "fin": "2026-12-17"
     }
   ]
 }
