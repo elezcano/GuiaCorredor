@@ -1151,19 +1151,19 @@
           "lado": "AR",
           "emisor": "Gendarmería Nacional",
           "organismo": "ar-pasos",
-          "valor": null,
-          "texto": "Cierre de la jornada (fuera del horario 09:00–19:15, hora de Argentina).",
-          "hora": "20:15",
+          "valor": "operativo",
+          "texto": "Abierto, horario 09:00–19:15 (hora de Argentina).",
+          "hora": "08:15",
           "fuente": "ar-seguridad-paso-jama",
-          "publicado": "2026-12-16",
-          "actualizado": "2026-12-16",
+          "publicado": "2026-12-17",
+          "actualizado": "2026-12-17",
           "evidencia": "oficial",
           "validacion": "verificado",
           "verificacion": {
             "verificadoPor": "vigilante",
             "rol": "vigilante",
-            "fecha": "2026-12-16",
-            "alcance": "Leído automáticamente de la web oficial el 16/12 a las 21:00 (hora de Argentina): estado de Gendarmería «CERRADO», horario 09:00-19:15."
+            "fecha": "2026-12-17",
+            "alcance": "Leído automáticamente de la web oficial el 17/12 a las 09:00 (hora de Argentina): estado de Gendarmería «ABIERTO», horario 09:00-19:15."
           }
         }
       ]
@@ -2216,39 +2216,39 @@
         },
         {
           "lado": "AR",
+          "emisor": "Gendarmería Nacional",
+          "organismo": "ar-pasos",
+          "valor": "operativo",
+          "texto": "Abierto, horario 09:00–19:00 (hora de Argentina).",
+          "hora": "08:04",
+          "fuente": "ar-seguridad-paso-sico",
+          "publicado": "2026-12-17",
+          "actualizado": "2026-12-17",
+          "evidencia": "oficial",
+          "validacion": "verificado",
+          "verificacion": {
+            "verificadoPor": "vigilante",
+            "rol": "vigilante",
+            "fecha": "2026-12-17",
+            "alcance": "Leído automáticamente de la web oficial el 17/12 a las 09:00 (hora de Argentina): estado de Gendarmería «ABIERTO», horario 09:00-19:00."
+          }
+        },
+        {
+          "lado": "AR",
           "emisor": "Vialidad Nacional",
           "valor": null,
           "texto": "RN 51 tramo San Antonio De Los Cobres - Paso De Sico. Transitar con precaución. Desvíos por obras en las secciones 2 y 3.",
           "hora": "08:30",
           "fuente": "ar-seguridad-paso-sico",
-          "publicado": "2026-12-16",
-          "actualizado": "2026-12-16",
+          "publicado": "2026-12-17",
+          "actualizado": "2026-12-17",
           "evidencia": "oficial",
           "validacion": "verificado",
           "verificacion": {
             "verificadoPor": "vigilante",
             "rol": "vigilante",
-            "fecha": "2026-12-16",
-            "alcance": "Leído automáticamente de la web oficial el 16/12 a las 10:00 (hora de Argentina): aviso de Vialidad «HABILITADA»: RN 51 tramo San Antonio De Los Cobres - Paso De Sico. Transitar con precaución. Desvíos por obras en las secciones 2 y 3."
-          }
-        },
-        {
-          "lado": "AR",
-          "emisor": "Gendarmería Nacional",
-          "organismo": "ar-pasos",
-          "valor": null,
-          "texto": "Cierre de la jornada (fuera del horario 09:00–19:00, hora de Argentina).",
-          "hora": "20:31",
-          "fuente": "ar-seguridad-paso-sico",
-          "publicado": "2026-12-16",
-          "actualizado": "2026-12-16",
-          "evidencia": "oficial",
-          "validacion": "verificado",
-          "verificacion": {
-            "verificadoPor": "vigilante",
-            "rol": "vigilante",
-            "fecha": "2026-12-16",
-            "alcance": "Leído automáticamente de la web oficial el 16/12 a las 22:00 (hora de Argentina): estado de Gendarmería «CERRADO», horario 09:00-19:00."
+            "fecha": "2026-12-17",
+            "alcance": "Leído automáticamente de la web oficial el 17/12 a las 09:00 (hora de Argentina): aviso de Vialidad «HABILITADA»: RN 51 tramo San Antonio De Los Cobres - Paso De Sico. Transitar con precaución. Desvíos por obras en las secciones 2 y 3."
           }
         }
       ]

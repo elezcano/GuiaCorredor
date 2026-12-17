@@ -487,7 +487,8 @@
         "rol": "vigilante",
         "fecha": "2026-12-16",
         "alcance": "Leído automáticamente de la web oficial el 16/12 a las 14:01 (hora de Argentina): BOQUERON – Ramales: BOQUERON – Ramales: No habilitado para carga. Clausurada para vehículos pesados (P/V/P). Informe del MOPC del 16/12/2026, 13:00 (hora de Paraguay).."
-      }
+      },
+      "ausencias": 1
     },
     {
       "id": "mopc-ruta-boqueron-ramales-no-pavimentados-me-ph",
@@ -686,7 +687,8 @@
         "rol": "vigilante",
         "fecha": "2026-12-16",
         "alcance": "Leído automáticamente de la web oficial el 16/12 a las 14:01 (hora de Argentina): Tramo: BOQUERON · RAMALES NO PAVIMENTDOS: BOQUERON · RAMALES NO PAVIMENTDOS: No habilitado para carga. Clausurado para vehiculos pesados por lluvia. Informe del MOPC del 16/12/2026, 13:00 (hora de Paraguay).."
-      }
+      },
+      "ausencias": 1
     },
     {
       "id": "mopc-ruta-boqueron-ramales-no-pavimentdos-20-mm-me-ph",
