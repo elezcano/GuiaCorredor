@@ -743,6 +743,36 @@
         "alcance": "Leído automáticamente de la web oficial el 17/12 a las 11:00 (hora de Argentina): RN 9, Yala - Volcán (Jujuy): la fuente ya no lo lista."
       },
       "fin": "2026-12-17"
+    },
+    {
+      "id": "dnit-dnit-alerta-para-interdicao-total-de-pontes-nas-rodovias-br-463-e-br-267-em",
+      "paises": [
+        "BR"
+      ],
+      "ubicacion": "BR-267/MS",
+      "tramo": "BR-267/MS",
+      "tipo": "obra",
+      "estado": "activa",
+      "gravedad": "rojo",
+      "resumen": "BR-267/MS: interdicción total · DNIT 17/12",
+      "descripcion": "BR-267/MS: Interdicción total, según el DNIT (alerta del 17/12/2026, 18:39, hora de Brasília). Texto oficial: «O DNIT informa que terão o tráfego totalmente interditado nesta quinta-feira (17), por medida de segurança, a ponte sobre o Rio Dourados, no km 28 da BR-463/MS, e a ponte sobre o Rio Brilhante, no km 347 da BR-267/MS, em Mato Grosso do Sul.»",
+      "tramos": [
+        "cg-pm"
+      ],
+      "fuente": "br-dnit-alertas",
+      "enlace": "https://www.gov.br/dnit/pt-br/central-de-conteudos/noticias-alerta-de-servicos/dnit-alerta-para-interdicao-total-de-pontes-nas-rodovias-br-463-e-br-267-em-mato-grosso-do-sul",
+      "publicado": "2026-12-17",
+      "horaFuente": "2026-12-17T21:39:00.000Z",
+      "impacto": "Interdicción total anunciada por el DNIT: mira en el texto oficial el día y la hora.",
+      "actualizado": "2026-12-17",
+      "evidencia": "oficial",
+      "validacion": "verificado",
+      "verificacion": {
+        "verificadoPor": "vigilante",
+        "rol": "vigilante",
+        "fecha": "2026-12-17",
+        "alcance": "Leído automáticamente de la web oficial el 17/12 a las 19:00 (hora de Argentina): BR-267/MS: BR-267/MS: Interdicción total, según el DNIT (alerta del 17/12/2026, 18:39, hora de Brasília). Texto oficial: «O DNIT informa que terão o tráfego totalmente interditado nesta quinta-feira (17), por medida de segurança, a ponte sobre o Rio Dourados, no km 28 da BR-463/MS, e a ponte sobre o Rio Brilhante, no km 347 da BR-267/MS, em Mato Grosso do Sul.»."
+      }
     }
   ]
 }
