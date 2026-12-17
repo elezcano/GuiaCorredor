@@ -527,23 +527,22 @@
       "ubicacion": "RN 9, S.S. de Jujuy -Yala (Jujuy)",
       "tramo": "RN 9: S.S. de Jujuy -Yala · pavimento",
       "tipo": "otro",
-      "estado": "resuelta",
+      "estado": "activa",
       "gravedad": "info",
-      "descripcion": "RN 9 (S.S. de Jujuy -Yala): Tramo concesionado por Autovia del NOA, emergencias: 0800122144.",
+      "descripcion": "RN 9 (S.S. de Jujuy -Yala): Tramo Concesionado AUTOVIA DEL NOA, Emergencias 0800-122-1144.",
       "paso": "jama",
       "fuente": "ar-vialidad-estado-rutas",
-      "publicado": "2026-11-18",
-      "horaFuente": "2026-11-18T12:00:00.000Z",
-      "actualizado": "2026-12-16",
+      "publicado": "2026-12-17",
+      "horaFuente": "2026-12-17T12:00:00.000Z",
+      "actualizado": "2026-12-17",
       "evidencia": "oficial",
       "validacion": "verificado",
       "verificacion": {
         "verificadoPor": "vigilante",
         "rol": "vigilante",
-        "fecha": "2026-12-16",
-        "alcance": "Leído automáticamente de la web oficial el 16/12 a las 13:01 (hora de Argentina): RN 9, S.S. de Jujuy -Yala (Jujuy): la fuente ya no lo lista."
-      },
-      "fin": "2026-12-16"
+        "fecha": "2026-12-17",
+        "alcance": "Leído automáticamente de la web oficial el 17/12 a las 10:00 (hora de Argentina): RN 9, S.S. de Jujuy -Yala (Jujuy): RN 9 (S.S. de Jujuy -Yala): Tramo Concesionado AUTOVIA DEL NOA, Emergencias 0800-122-1144.."
+      }
     },
     {
       "id": "vn-jujuy-rn66-emp-rn-9-el-cadillal",
@@ -742,7 +741,8 @@
         "rol": "vigilante",
         "fecha": "2026-12-16",
         "alcance": "Leído automáticamente de la web oficial el 16/12 a las 13:01 (hora de Argentina): RN 9, Yala - Volcán (Jujuy): RN 9 (Yala - Volcán): Tramo Concesionado AUTOVIA DEL NOA, Emergencias 0800-122-1144.."
-      }
+      },
+      "ausencias": 1
     }
   ]
 }
