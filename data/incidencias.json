@@ -772,7 +772,8 @@
         "rol": "vigilante",
         "fecha": "2026-12-17",
         "alcance": "Leído automáticamente de la web oficial el 17/12 a las 19:00 (hora de Argentina): BR-267/MS: BR-267/MS: Interdicción total, según el DNIT (alerta del 17/12/2026, 18:39, hora de Brasília). Texto oficial: «O DNIT informa que terão o tráfego totalmente interditado nesta quinta-feira (17), por medida de segurança, a ponte sobre o Rio Dourados, no km 28 da BR-463/MS, e a ponte sobre o Rio Brilhante, no km 347 da BR-267/MS, em Mato Grosso do Sul.»."
-      }
+      },
+      "ausencias": 1
     }
   ]
 }
