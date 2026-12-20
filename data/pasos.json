@@ -1151,19 +1151,19 @@
           "lado": "AR",
           "emisor": "Gendarmería Nacional",
           "organismo": "ar-pasos",
-          "valor": null,
-          "texto": "Cierre de la jornada (fuera del horario 09:00–19:15, hora de Argentina).",
-          "hora": "20:22",
+          "valor": "operativo",
+          "texto": "Abierto, horario 09:00–19:15 (hora de Argentina).",
+          "hora": "08:17",
           "fuente": "ar-seguridad-paso-jama",
-          "publicado": "2026-12-19",
-          "actualizado": "2026-12-19",
+          "publicado": "2026-12-20",
+          "actualizado": "2026-12-20",
           "evidencia": "oficial",
           "validacion": "verificado",
           "verificacion": {
             "verificadoPor": "vigilante",
             "rol": "vigilante",
-            "fecha": "2026-12-19",
-            "alcance": "Leído automáticamente de la web oficial el 19/12 a las 21:00 (hora de Argentina): estado de Gendarmería «CERRADO», horario 09:00-19:15."
+            "fecha": "2026-12-20",
+            "alcance": "Leído automáticamente de la web oficial el 20/12 a las 10:00 (hora de Argentina): estado de Gendarmería «ABIERTO», horario 09:00-19:15."
           }
         }
       ]
@@ -2300,9 +2300,9 @@
           "lado": "AR",
           "emisor": "Gendarmería Nacional",
           "organismo": "ar-pasos",
-          "valor": null,
-          "texto": "Cierre de la jornada (fuera del horario 09:00–19:00, hora de Argentina).",
-          "hora": "08:19",
+          "valor": "operativo",
+          "texto": "Abierto, horario 09:00–19:00 (hora de Argentina).",
+          "hora": "08:50",
           "fuente": "ar-seguridad-paso-sico",
           "publicado": "2026-12-20",
           "actualizado": "2026-12-20",
@@ -2312,7 +2312,7 @@
             "verificadoPor": "vigilante",
             "rol": "vigilante",
             "fecha": "2026-12-20",
-            "alcance": "Leído automáticamente de la web oficial el 20/12 a las 09:00 (hora de Argentina): estado de Gendarmería «CERRADO», horario 09:00-19:00."
+            "alcance": "Leído automáticamente de la web oficial el 20/12 a las 10:00 (hora de Argentina): estado de Gendarmería «ABIERTO», horario 09:00-19:00."
           }
         }
       ]
