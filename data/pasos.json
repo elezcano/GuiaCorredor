@@ -2313,25 +2313,6 @@
         },
         {
           "lado": "AR",
-          "emisor": "Gendarmería Nacional",
-          "organismo": "ar-pasos",
-          "valor": "operativo",
-          "texto": "Abierto, horario 09:00–19:00 (hora de Argentina).",
-          "hora": "07:31",
-          "fuente": "ar-seguridad-paso-sico",
-          "publicado": "2026-12-21",
-          "actualizado": "2026-12-21",
-          "evidencia": "oficial",
-          "validacion": "verificado",
-          "verificacion": {
-            "verificadoPor": "vigilante",
-            "rol": "vigilante",
-            "fecha": "2026-12-21",
-            "alcance": "Leído automáticamente de la web oficial el 21/12 a las 10:01 (hora de Argentina): estado de Gendarmería «ABIERTO», horario 09:00-19:00."
-          }
-        },
-        {
-          "lado": "AR",
           "emisor": "Vialidad Nacional",
           "valor": null,
           "texto": "RN 51 tramo San Antonio De Los Cobres - Paso De Sico. Transitar con precaución. Desvíos por obras en las secciones 2 y 3.",
@@ -2346,6 +2327,25 @@
             "rol": "vigilante",
             "fecha": "2026-12-21",
             "alcance": "Leído automáticamente de la web oficial el 21/12 a las 13:00 (hora de Argentina): aviso de Vialidad «HABILITADA»: RN 51 tramo San Antonio De Los Cobres - Paso De Sico. Transitar con precaución. Desvíos por obras en las secciones 2 y 3."
+          }
+        },
+        {
+          "lado": "AR",
+          "emisor": "Gendarmería Nacional",
+          "organismo": "ar-pasos",
+          "valor": null,
+          "texto": "Cierre de la jornada (fuera del horario 09:00–19:00, hora de Argentina).",
+          "hora": "19:34",
+          "fuente": "ar-seguridad-paso-sico",
+          "publicado": "2026-12-21",
+          "actualizado": "2026-12-21",
+          "evidencia": "oficial",
+          "validacion": "verificado",
+          "verificacion": {
+            "verificadoPor": "vigilante",
+            "rol": "vigilante",
+            "fecha": "2026-12-21",
+            "alcance": "Leído automáticamente de la web oficial el 21/12 a las 20:00 (hora de Argentina): estado de Gendarmería «CERRADO», horario 09:00-19:00."
           }
         }
       ]
