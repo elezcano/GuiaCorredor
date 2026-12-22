@@ -176,21 +176,21 @@
       "tipo": "otro",
       "estado": "activa",
       "gravedad": "info",
-      "descripcion": "RN 34 (Lte. Con Salta - Acc. Norte a San Pedro): Circular con precaución entre los km 1149-1174 (empalme RN 66)-km 1196 (acceso norte a San Pedro), por obras de duplicación de calzada. Desvios de transito en km 1159, distribuidores RP 1 (km 1188), km1161, y RP 56 (km 1190).",
+      "descripcion": "RN 34 (Lte. Con Salta - Acc. Norte a San Pedro): Circular con extrema precaución entre los km 1149-1174 (empalme RN 66)-km 1196 (acceso norte a San Pedro), por obra de duplicación de calzada.",
       "tramos": [
         "pozo-hondo"
       ],
       "fuente": "ar-vialidad-estado-rutas",
-      "publicado": "2026-11-17",
-      "horaFuente": "2026-11-17T12:00:00.000Z",
-      "actualizado": "2026-11-17",
+      "publicado": "2026-12-22",
+      "horaFuente": "2026-12-22T12:00:00.000Z",
+      "actualizado": "2026-12-22",
       "evidencia": "oficial",
       "validacion": "verificado",
       "verificacion": {
         "verificadoPor": "vigilante",
         "rol": "vigilante",
-        "fecha": "2026-11-17",
-        "alcance": "Leído automáticamente de la web oficial el 17/11 a las 18:12 (hora de Argentina): RN 34, Lte. Con Salta - Acc. Norte a San Pedro (Jujuy): RN 34 (Lte. Con Salta - Acc. Norte a San Pedro): Circular con precaución entre los km 1149-1174 (empalme RN 66)-km 1196 (acceso norte a San Pedro), por obras de duplicación de calzada. Desvios de transito en km 1159, distribuidores RP 1 (km 1188), km1161, y RP 56 (km 1190).."
+        "fecha": "2026-12-22",
+        "alcance": "Leído automáticamente de la web oficial el 22/12 a las 10:00 (hora de Argentina): RN 34, Lte. Con Salta - Acc. Norte a San Pedro (Jujuy): RN 34 (Lte. Con Salta - Acc. Norte a San Pedro): Circular con extrema precaución entre los km 1149-1174 (empalme RN 66)-km 1196 (acceso norte a San Pedro), por obra de duplicación de calzada.."
       }
     },
     {
@@ -203,21 +203,21 @@
       "tipo": "otro",
       "estado": "activa",
       "gravedad": "info",
-      "descripcion": "RN 34 (Acc. a San Pedro -Lte. Con Salta): Circular con precaución en pte. A° El Zanjón (km 1207,31), pte.Rio Negro I (km.1210,37), pte.Rio Negro II (km.1210,80), Pte Rio Negro III (km.1211,21), un vehículo por vez. Circular con extrema precaución por desvio de transito en Libertador Gral. San Martin, km 1246, por obra sobre la calzada.",
+      "descripcion": "RN 34 (Acc. a San Pedro -Lte. Con Salta): Circular con precaución en pte. A° El Zanjón (km 1207,31), pte.Rio Negro I (km.1210,37), pte.Rio Negro II (km.1210,80), Pte Rio Negro III (km.1211,21), un vehículo por vez.",
       "tramos": [
         "pozo-hondo"
       ],
       "fuente": "ar-vialidad-estado-rutas",
-      "publicado": "2026-11-23",
-      "horaFuente": "2026-11-23T12:00:00.000Z",
-      "actualizado": "2026-11-23",
+      "publicado": "2026-12-22",
+      "horaFuente": "2026-12-22T12:00:00.000Z",
+      "actualizado": "2026-12-22",
       "evidencia": "oficial",
       "validacion": "verificado",
       "verificacion": {
         "verificadoPor": "vigilante",
         "rol": "vigilante",
-        "fecha": "2026-11-23",
-        "alcance": "Leído automáticamente de la web oficial el 23/11 a las 19:00 (hora de Argentina): RN 34, Acc. a San Pedro -Lte. Con Salta (Jujuy): RN 34 (Acc. a San Pedro -Lte. Con Salta): Circular con precaución en pte. A° El Zanjón (km 1207,31), pte.Rio Negro I (km.1210,37), pte.Rio Negro II (km.1210,80), Pte Rio Negro III (km.1211,21), un vehículo por vez. Circular con extrema precaución por desvio de transito en Libertador Gral. San Martin, km 1246, por obra sobre la calzada.."
+        "fecha": "2026-12-22",
+        "alcance": "Leído automáticamente de la web oficial el 22/12 a las 10:00 (hora de Argentina): RN 34, Acc. a San Pedro -Lte. Con Salta (Jujuy): RN 34 (Acc. a San Pedro -Lte. Con Salta): Circular con precaución en pte. A° El Zanjón (km 1207,31), pte.Rio Negro I (km.1210,37), pte.Rio Negro II (km.1210,80), Pte Rio Negro III (km.1211,21), un vehículo por vez.."
       }
     },
     {
