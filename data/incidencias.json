@@ -542,7 +542,8 @@
         "rol": "vigilante",
         "fecha": "2026-12-17",
         "alcance": "Leído automáticamente de la web oficial el 17/12 a las 10:00 (hora de Argentina): RN 9, S.S. de Jujuy -Yala (Jujuy): RN 9 (S.S. de Jujuy -Yala): Tramo Concesionado AUTOVIA DEL NOA, Emergencias 0800-122-1144.."
-      }
+      },
+      "ausencias": 1
     },
     {
       "id": "vn-jujuy-rn66-emp-rn-9-el-cadillal",
@@ -569,7 +570,8 @@
         "rol": "vigilante",
         "fecha": "2026-12-16",
         "alcance": "Leído automáticamente de la web oficial el 16/12 a las 13:01 (hora de Argentina): RN 66, Emp. RN 9 - El Cadillal (Jujuy): RN 66 (Emp. RN 9 - El Cadillal): Tramo Concesionado AUTOVIA DEL NOA, Emergencias 0800-122-1144.."
-      }
+      },
+      "ausencias": 1
     },
     {
       "id": "vn-jujuy-rn66-el-cadillal-emp-rn-34",
@@ -596,7 +598,8 @@
         "rol": "vigilante",
         "fecha": "2026-12-16",
         "alcance": "Leído automáticamente de la web oficial el 16/12 a las 13:01 (hora de Argentina): RN 66, El Cadillal - Emp. RN 34 (Jujuy): RN 66 (El Cadillal - Emp. RN 34): Tramo Concesionado AUTOVIA DEL NOA, Emergencias 0800-122-1144.."
-      }
+      },
+      "ausencias": 1
     },
     {
       "id": "dnit-dnit-alerta-para-interrupcao-total-no-km-624-3-da-br267-ms-1",
