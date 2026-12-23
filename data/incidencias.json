@@ -527,23 +527,22 @@
       "ubicacion": "RN 9, S.S. de Jujuy -Yala (Jujuy)",
       "tramo": "RN 9: S.S. de Jujuy -Yala · pavimento",
       "tipo": "otro",
-      "estado": "resuelta",
+      "estado": "activa",
       "gravedad": "info",
-      "descripcion": "RN 9 (S.S. de Jujuy -Yala): Tramo Concesionado AUTOVIA DEL NOA, Emergencias 0800-122-1144.",
+      "descripcion": "RN 9 (S.S. de Jujuy -Yala): Tramo concesionado-Autovia del NOA: Emergencias 0800-122-1144.",
       "paso": "jama",
       "fuente": "ar-vialidad-estado-rutas",
-      "publicado": "2026-12-17",
-      "horaFuente": "2026-12-17T12:00:00.000Z",
-      "actualizado": "2026-12-22",
+      "publicado": "2026-12-23",
+      "horaFuente": "2026-12-23T12:00:00.000Z",
+      "actualizado": "2026-12-23",
       "evidencia": "oficial",
       "validacion": "verificado",
       "verificacion": {
         "verificadoPor": "vigilante",
         "rol": "vigilante",
-        "fecha": "2026-12-22",
-        "alcance": "Leído automáticamente de la web oficial el 22/12 a las 18:56 (hora de Argentina): RN 9, S.S. de Jujuy -Yala (Jujuy): la fuente ya no lo lista."
-      },
-      "fin": "2026-12-22"
+        "fecha": "2026-12-23",
+        "alcance": "Leído automáticamente de la web oficial el 23/12 a las 11:00 (hora de Argentina): RN 9, S.S. de Jujuy -Yala (Jujuy): RN 9 (S.S. de Jujuy -Yala): Tramo concesionado-Autovia del NOA: Emergencias 0800-122-1144.."
+      }
     },
     {
       "id": "vn-jujuy-rn66-emp-rn-9-el-cadillal",
@@ -553,25 +552,24 @@
       "ubicacion": "RN 66, Emp. RN 9 - El Cadillal (Jujuy)",
       "tramo": "RN 66: Emp. RN 9 - El Cadillal · pavimento",
       "tipo": "otro",
-      "estado": "resuelta",
+      "estado": "activa",
       "gravedad": "info",
-      "descripcion": "RN 66 (Emp. RN 9 - El Cadillal): Tramo Concesionado AUTOVIA DEL NOA, Emergencias 0800-122-1144.",
+      "descripcion": "RN 66 (Emp. RN 9 - El Cadillal): Tramo concesionado-Autovia del NOA: Emergencias 0800-122-1144.",
       "tramos": [
         "pozo-hondo"
       ],
       "fuente": "ar-vialidad-estado-rutas",
-      "publicado": "2026-12-16",
-      "horaFuente": "2026-12-16T12:00:00.000Z",
-      "actualizado": "2026-12-22",
+      "publicado": "2026-12-23",
+      "horaFuente": "2026-12-23T12:00:00.000Z",
+      "actualizado": "2026-12-23",
       "evidencia": "oficial",
       "validacion": "verificado",
       "verificacion": {
         "verificadoPor": "vigilante",
         "rol": "vigilante",
-        "fecha": "2026-12-22",
-        "alcance": "Leído automáticamente de la web oficial el 22/12 a las 18:56 (hora de Argentina): RN 66, Emp. RN 9 - El Cadillal (Jujuy): la fuente ya no lo lista."
-      },
-      "fin": "2026-12-22"
+        "fecha": "2026-12-23",
+        "alcance": "Leído automáticamente de la web oficial el 23/12 a las 11:00 (hora de Argentina): RN 66, Emp. RN 9 - El Cadillal (Jujuy): RN 66 (Emp. RN 9 - El Cadillal): Tramo concesionado-Autovia del NOA: Emergencias 0800-122-1144.."
+      }
     },
     {
       "id": "vn-jujuy-rn66-el-cadillal-emp-rn-34",
@@ -581,25 +579,24 @@
       "ubicacion": "RN 66, El Cadillal - Emp. RN 34 (Jujuy)",
       "tramo": "RN 66: El Cadillal - Emp. RN 34 · pavimento",
       "tipo": "otro",
-      "estado": "resuelta",
+      "estado": "activa",
       "gravedad": "info",
-      "descripcion": "RN 66 (El Cadillal - Emp. RN 34): Tramo Concesionado AUTOVIA DEL NOA, Emergencias 0800-122-1144.",
+      "descripcion": "RN 66 (El Cadillal - Emp. RN 34): Tramo concesionado-Autovia del NOA: Emergencias 0800-122-1144.",
       "tramos": [
         "pozo-hondo"
       ],
       "fuente": "ar-vialidad-estado-rutas",
-      "publicado": "2026-12-16",
-      "horaFuente": "2026-12-16T12:00:00.000Z",
-      "actualizado": "2026-12-22",
+      "publicado": "2026-12-23",
+      "horaFuente": "2026-12-23T12:00:00.000Z",
+      "actualizado": "2026-12-23",
       "evidencia": "oficial",
       "validacion": "verificado",
       "verificacion": {
         "verificadoPor": "vigilante",
         "rol": "vigilante",
-        "fecha": "2026-12-22",
-        "alcance": "Leído automáticamente de la web oficial el 22/12 a las 18:56 (hora de Argentina): RN 66, El Cadillal - Emp. RN 34 (Jujuy): la fuente ya no lo lista."
-      },
-      "fin": "2026-12-22"
+        "fecha": "2026-12-23",
+        "alcance": "Leído automáticamente de la web oficial el 23/12 a las 11:00 (hora de Argentina): RN 66, El Cadillal - Emp. RN 34 (Jujuy): RN 66 (El Cadillal - Emp. RN 34): Tramo concesionado-Autovia del NOA: Emergencias 0800-122-1144.."
+      }
     },
     {
       "id": "dnit-dnit-alerta-para-interrupcao-total-no-km-624-3-da-br267-ms-1",
