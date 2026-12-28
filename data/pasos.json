@@ -2473,24 +2473,6 @@
         },
         {
           "lado": "AR",
-          "emisor": "Vialidad Nacional",
-          "valor": null,
-          "texto": "RN 51 tramo San Antonio De Los Cobres - Paso De Sico. Transitar con precaución. Desvíos por obras en las secciones 2 y 3.",
-          "hora": "08:30",
-          "fuente": "ar-seguridad-paso-sico",
-          "publicado": "2026-12-22",
-          "actualizado": "2026-12-22",
-          "evidencia": "oficial",
-          "validacion": "verificado",
-          "verificacion": {
-            "verificadoPor": "vigilante",
-            "rol": "vigilante",
-            "fecha": "2026-12-22",
-            "alcance": "Leído automáticamente de la web oficial el 22/12 a las 11:00 (hora de Argentina): aviso de Vialidad «HABILITADA»: RN 51 tramo San Antonio De Los Cobres - Paso De Sico. Transitar con precaución. Desvíos por obras en las secciones 2 y 3."
-          }
-        },
-        {
-          "lado": "AR",
           "emisor": "Gendarmería Nacional",
           "organismo": "ar-pasos",
           "valor": null,
@@ -2506,6 +2488,24 @@
             "rol": "vigilante",
             "fecha": "2026-12-27",
             "alcance": "Leído automáticamente de la web oficial el 27/12 a las 22:00 (hora de Argentina): estado de Gendarmería «CERRADO», horario 09:00-19:00."
+          }
+        },
+        {
+          "lado": "AR",
+          "emisor": "Vialidad Nacional",
+          "valor": null,
+          "texto": "RN 51 tramo San Antonio De Los Cobres - Paso De Sico. Transitar con precaución. Desvíos por obras en las secciones 2 y 3.",
+          "hora": "08:30",
+          "fuente": "ar-seguridad-paso-sico",
+          "publicado": "2026-12-28",
+          "actualizado": "2026-12-28",
+          "evidencia": "oficial",
+          "validacion": "verificado",
+          "verificacion": {
+            "verificadoPor": "vigilante",
+            "rol": "vigilante",
+            "fecha": "2026-12-28",
+            "alcance": "Leído automáticamente de la web oficial el 28/12 a las 09:00 (hora de Argentina): aviso de Vialidad «HABILITADA»: RN 51 tramo San Antonio De Los Cobres - Paso De Sico. Transitar con precaución. Desvíos por obras en las secciones 2 y 3."
           }
         }
       ]
