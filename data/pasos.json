@@ -1216,19 +1216,19 @@
           "lado": "AR",
           "emisor": "Gendarmería Nacional",
           "organismo": "ar-pasos",
-          "valor": null,
-          "texto": "Cierre de la jornada (fuera del horario 09:00–19:15, hora de Argentina).",
-          "hora": "20:14",
+          "valor": "operativo",
+          "texto": "Abierto, horario 09:00–19:15 (hora de Argentina).",
+          "hora": "08:16",
           "fuente": "ar-seguridad-paso-jama",
-          "publicado": "2026-12-31",
-          "actualizado": "2026-12-31",
+          "publicado": "2027-01-01",
+          "actualizado": "2027-01-01",
           "evidencia": "oficial",
           "validacion": "verificado",
           "verificacion": {
             "verificadoPor": "vigilante",
             "rol": "vigilante",
-            "fecha": "2026-12-31",
-            "alcance": "Leído automáticamente de la web oficial el 31/12 a las 21:01 (hora de Argentina): estado de Gendarmería «CERRADO», horario 09:00-19:15."
+            "fecha": "2027-01-01",
+            "alcance": "Leído automáticamente de la web oficial el 01/01 a las 09:01 (hora de Argentina): estado de Gendarmería «ABIERTO», horario 09:00-19:15."
           }
         }
       ]
